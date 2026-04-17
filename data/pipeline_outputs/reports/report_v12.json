@@ -1,0 +1,331 @@
+{
+  "schema_version": 12,
+  "overall_accuracy": 1.0,
+  "per_field_accuracy": {
+    "bulletin_month": 1.0,
+    "final_action_date_eb1_india": 1.0,
+    "final_action_date_eb2_india": 1.0,
+    "final_action_date_eb3_india": 1.0,
+    "filing_date_eb1_india": 1.0,
+    "filing_date_eb2_india": 1.0,
+    "filing_date_eb3_india": 1.0
+  },
+  "failures": [],
+  "results": [
+    {
+      "doc_id": "visabulletin_April2026",
+      "field_path": "bulletin_month",
+      "field_type": "string",
+      "expected": "April 2026",
+      "got": "April 2026",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_April2026",
+      "field_path": "final_action_date_eb1_india",
+      "field_type": "date",
+      "expected": "01APR23",
+      "got": "01APR23",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_April2026",
+      "field_path": "final_action_date_eb2_india",
+      "field_type": "date",
+      "expected": "15JUL14",
+      "got": "15JUL14",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_April2026",
+      "field_path": "final_action_date_eb3_india",
+      "field_type": "date",
+      "expected": "15NOV13",
+      "got": "15NOV13",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_April2026",
+      "field_path": "filing_date_eb1_india",
+      "field_type": "date",
+      "expected": "01DEC23",
+      "got": "01DEC23",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_April2026",
+      "field_path": "filing_date_eb2_india",
+      "field_type": "date",
+      "expected": "15JAN15",
+      "got": "15JAN15",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_April2026",
+      "field_path": "filing_date_eb3_india",
+      "field_type": "date",
+      "expected": "15JAN15",
+      "got": "15JAN15",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_March2026",
+      "field_path": "bulletin_month",
+      "field_type": "string",
+      "expected": "March 2026",
+      "got": "March 2026",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_March2026",
+      "field_path": "final_action_date_eb1_india",
+      "field_type": "date",
+      "expected": "01MAR23",
+      "got": "01MAR23",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_March2026",
+      "field_path": "final_action_date_eb2_india",
+      "field_type": "date",
+      "expected": "15SEP13",
+      "got": "15SEP13",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_March2026",
+      "field_path": "final_action_date_eb3_india",
+      "field_type": "date",
+      "expected": "15NOV13",
+      "got": "15NOV13",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_March2026",
+      "field_path": "filing_date_eb1_india",
+      "field_type": "date",
+      "expected": "01DEC23",
+      "got": "01DEC23",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_March2026",
+      "field_path": "filing_date_eb2_india",
+      "field_type": "date",
+      "expected": "01NOV14",
+      "got": "01NOV14",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_March2026",
+      "field_path": "filing_date_eb3_india",
+      "field_type": "date",
+      "expected": "15AUG14",
+      "got": "15AUG14",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_February2026",
+      "field_path": "bulletin_month",
+      "field_type": "string",
+      "expected": "February 2026",
+      "got": "February 2026",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_February2026",
+      "field_path": "final_action_date_eb1_india",
+      "field_type": "date",
+      "expected": "01FEB23",
+      "got": "01FEB23",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_February2026",
+      "field_path": "final_action_date_eb2_india",
+      "field_type": "date",
+      "expected": "15JUL13",
+      "got": "15JUL13",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_February2026",
+      "field_path": "final_action_date_eb3_india",
+      "field_type": "date",
+      "expected": "15NOV13",
+      "got": "15NOV13",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_February2026",
+      "field_path": "filing_date_eb1_india",
+      "field_type": "date",
+      "expected": "01AUG23",
+      "got": "01AUG23",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_February2026",
+      "field_path": "filing_date_eb2_india",
+      "field_type": "date",
+      "expected": "01DEC13",
+      "got": "01DEC13",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_February2026",
+      "field_path": "filing_date_eb3_india",
+      "field_type": "date",
+      "expected": "15AUG14",
+      "got": "15AUG14",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_January2026",
+      "field_path": "bulletin_month",
+      "field_type": "string",
+      "expected": "January 2026",
+      "got": "January 2026",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_January2026",
+      "field_path": "final_action_date_eb1_india",
+      "field_type": "date",
+      "expected": "01FEB23",
+      "got": "01FEB23",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_January2026",
+      "field_path": "final_action_date_eb2_india",
+      "field_type": "date",
+      "expected": "15JUL13",
+      "got": "15JUL13",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_January2026",
+      "field_path": "final_action_date_eb3_india",
+      "field_type": "date",
+      "expected": "15NOV13",
+      "got": "15NOV13",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_January2026",
+      "field_path": "filing_date_eb1_india",
+      "field_type": "date",
+      "expected": "01AUG23",
+      "got": "01AUG23",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_January2026",
+      "field_path": "filing_date_eb2_india",
+      "field_type": "date",
+      "expected": "01DEC13",
+      "got": "01DEC13",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_January2026",
+      "field_path": "filing_date_eb3_india",
+      "field_type": "date",
+      "expected": "15AUG14",
+      "got": "15AUG14",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_May2026",
+      "field_path": "bulletin_month",
+      "field_type": "string",
+      "expected": "May 2026",
+      "got": "May 2026",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_May2026",
+      "field_path": "final_action_date_eb1_india",
+      "field_type": "date",
+      "expected": "01APR23",
+      "got": "01APR23",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_May2026",
+      "field_path": "final_action_date_eb2_india",
+      "field_type": "date",
+      "expected": "15JUL14",
+      "got": "15JUL14",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_May2026",
+      "field_path": "final_action_date_eb3_india",
+      "field_type": "date",
+      "expected": "15NOV13",
+      "got": "15NOV13",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_May2026",
+      "field_path": "filing_date_eb1_india",
+      "field_type": "date",
+      "expected": "01DEC23",
+      "got": "01DEC23",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_May2026",
+      "field_path": "filing_date_eb2_india",
+      "field_type": "date",
+      "expected": "15JAN15",
+      "got": "15JAN15",
+      "passed": true,
+      "reason": ""
+    },
+    {
+      "doc_id": "visabulletin_May2026",
+      "field_path": "filing_date_eb3_india",
+      "field_type": "date",
+      "expected": "15JAN15",
+      "got": "15JAN15",
+      "passed": true,
+      "reason": ""
+    }
+  ]
+}

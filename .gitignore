@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Env
+.env
+.env.local
+
+# Storage (runtime artifacts)
+app/storage/documents/*
+app/storage/parsed/*
+app/storage/schemas/*
+app/storage/extractions/*
+app/storage/reports/*
+!app/storage/**/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp

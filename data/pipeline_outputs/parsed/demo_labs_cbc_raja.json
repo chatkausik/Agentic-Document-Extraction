@@ -1,0 +1,4816 @@
+{
+  "markdown": "<a id='c2f89568-55eb-41b0-abbf-2940324644b0'></a>\n\n<::logo: MedibirD\nMedibirD\nDIAGNOSTICS\nWhite text on a blue rectangular background.::>\n\n<a id='cfb42ae7-842d-485a-8080-9682e9f7ca1a'></a>\n\n<::logo: Unbranded\n24 7 PROMPT HOME SAMPLE COLLECTION\nA blue house-shaped icon with a white circular badge containing text, and a blood sample tube extending from the top right.::>\n\n<a id='d67e2ebc-eead-4ed4-b553-a9d0fcb2766a'></a>\n\n<::logo: Unidentified\n24 7\n7076-90-90-90\nPRIORITY\nHELPLINE\nThe logo features a blue and white circular design with a headset icon, indicating a helpline service.::>\n\n<a id='4bf38fa4-e7e3-4006-91bf-c4bfb69c28e3'></a>\n\n<::logo: Undetermined\nON-TIME EVERY TIME GUARANTEED\nA blue stopwatch with a thumbs-up icon in the center and text around the bezel.::>\n\n<a id='abf0c218-1730-4fb4-a0c5-fa68690af8bd'></a>\n\nPatient Name : Mr. RAJA\nAge/Gender : 26 Yrs. / Male\nMobile No : 7618228202\nRef Doctor : MEDIBIRD DIAGNOSTICS\nClient Name : MEDIBIRD HOME COLLECTION\n\n<a id='388a9dec-f216-4fb5-9225-923cc796f75a'></a>\n\nCollected: 03/11/2023 10:29:00\nReceived: 03/11/2023 12:24:19\nReported: 03/11/2023 15:27:06\nVisit Id: 5681 151022\nBarcode no: 330247125\n\n<a id='7162d4ac-c61c-4fe0-b5ef-9041bc1774d6'></a>\n\n<table id=\"0-1\">\n<tr><td id=\"0-2\" colspan=\"4\">Department of Haematology</td></tr>\n<tr><td id=\"0-3\" colspan=\"4\">Complete Blood Count (EDTA Whole Blood)</td></tr>\n<tr><td id=\"0-4\">Test</td><td id=\"0-5\">Result</td><td id=\"0-6\">Unit</td><td id=\"0-7\">Biological Ref. Range</td></tr>\n<tr><td id=\"0-8\">Haemoglobin\nMethod-Spectrophotometry</td><td id=\"0-9\">12.7</td><td id=\"0-a\">g/dl</td><td id=\"0-b\">11-14 g/dl</td></tr>\n<tr><td id=\"0-c\">RBC Count</td><td id=\"0-d\">4.71</td><td id=\"0-e\">million/\u00b5l</td><td id=\"0-f\">3.8-4.8 million/\u00b5l</td></tr>\n<tr><td id=\"0-g\">Method-Electrical Impedance</td><td id=\"0-h\"></td><td id=\"0-i\"></td><td id=\"0-j\"></td></tr>\n<tr><td id=\"0-k\">Haematocrit (PCV/HCT)\nMethod-Derived</td><td id=\"0-l\">36.5</td><td id=\"0-m\">%</td><td id=\"0-n\">32-54 %</td></tr>\n<tr><td id=\"0-o\">Mean Corpuscular Volume (MCV)\nMethod-Derived</td><td id=\"0-p\">77.6 [L]</td><td id=\"0-q\">fl</td><td id=\"0-r\">80.0-96.0 fl</td></tr>\n<tr><td id=\"0-s\">Mean Corpuscular Haemoglobin MCH\nMethod-Derived</td><td id=\"0-t\">26.9 [L]</td><td id=\"0-u\">Pg</td><td id=\"0-v\">27-33 Pg</td></tr>\n<tr><td id=\"0-w\">Mean Corpuscular Haem. Conc. MCHC</td><td id=\"0-x\">34.7</td><td id=\"0-y\">g/dl</td><td id=\"0-z\">32-36 g/dl</td></tr>\n<tr><td id=\"0-A\">Method-Derived</td><td id=\"0-B\"></td><td id=\"0-C\"></td><td id=\"0-D\"></td></tr>\n<tr><td id=\"0-E\">RDW-CV\nMethod-Derived</td><td id=\"0-F\">14.5</td><td id=\"0-G\">%</td><td id=\"0-H\">11.0-17.0 %</td></tr>\n<tr><td id=\"0-I\">RDW-SD\nMethod-Derived</td><td id=\"0-J\">39.7</td><td id=\"0-K\">fL</td><td id=\"0-L\">39-46 fL</td></tr>\n<tr><td id=\"0-M\">MPV</td><td id=\"0-N\">9.4</td><td id=\"0-O\">fL</td><td id=\"0-P\">7.0-10.0 fL</td></tr>\n<tr><td id=\"0-Q\">Method-Derived</td><td id=\"0-R\"></td><td id=\"0-S\"></td><td id=\"0-T\"></td></tr>\n<tr><td id=\"0-U\">PDW\nMethod-Derived</td><td id=\"0-V\">10.7</td><td id=\"0-W\">fL</td><td id=\"0-X\">9-15 fL</td></tr>\n<tr><td id=\"0-Y\">Total Leukocytes Count\nMethod-Electrical Impedance</td><td id=\"0-Z\">2980 [L]</td><td id=\"0-10\">/cumm</td><td id=\"0-11\">4000-10000 /cumm</td></tr>\n<tr><td id=\"0-12\">Platelet Count\nMethod-Electrical Impedance/Microscopy</td><td id=\"0-13\">2.05</td><td id=\"0-14\">Lakhs/cumm</td><td id=\"0-15\">1.5-4.50 Lakhs/cumm</td></tr>\n<tr><td id=\"0-16\" colspan=\"3\">DIFFERENTIAL COUNT</td><td id=\"0-17\"></td></tr>\n<tr><td id=\"0-18\">Neutrophils\nMethod-Flowcytometry /microscopy</td><td id=\"0-19\">64</td><td id=\"0-1a\">%</td><td id=\"0-1b\">40-80 %</td></tr>\n<tr><td id=\"0-1c\">Lymphocytes Method-Flowcytometry /microscopy</td><td id=\"0-1d\">30</td><td id=\"0-1e\">%</td><td id=\"0-1f\">20-40 %</td></tr>\n<tr><td id=\"0-1g\">Eosoniphils Method-Flowcytometry /microscopy</td><td id=\"0-1h\">02</td><td id=\"0-1i\">%</td><td id=\"0-1j\">1-6 %</td></tr>\n<tr><td id=\"0-1k\">Monocytes Method-Flowcytometry /microscopy</td><td id=\"0-1l\">04</td><td id=\"0-1m\">%</td><td id=\"0-1n\">2-10 %</td></tr>\n<tr><td id=\"0-1o\">Basophils</td><td id=\"0-1p\">00</td><td id=\"0-1q\">%</td><td id=\"0-1r\">0-1 %</td></tr>\n<tr><td id=\"0-1s\">Method-Flowcytometry /microscopy</td><td id=\"0-1t\"></td><td id=\"0-1u\"></td><td id=\"0-1v\"></td></tr>\n</table>\n\n<a id='bc38fa09-8c4b-4a79-b72e-c51d00fa461a'></a>\n\n<::attestation: Signature\nsigned\nSignature: legible\nDr. Pankaj Pandey\nMBBS, MD (Pathology)\nA purple handwritten signature is positioned above the printed name and qualifications \"Dr. Pankaj Pandey MBBS, MD (Pathology)\" in the center of the image.::>\n\n<a id='5456dd36-eda9-455b-9930-f580a0dca49d'></a>\n\n<::logo: Medibird Diagnostics\nMEDIBIRD DIAGNOSTICS NEW DELHI\nA circular blue stamp with text around the perimeter and a diagonal line through the center, with the word \"Sign\" on a paperclip icon in the middle::>\n\n<a id='f1b61596-642f-44e1-8d33-2df2f9695269'></a>\n\n<::scan_code: Code 128\n330247125\nThis is a black and white barcode with the number 330247125 printed below it.::>\n\n<a id='53fc7eb5-4e61-474e-904d-1dcf1bce21f8'></a>\n\nPage 1 of 3\n\n<a id='37070f47-0f36-4e7f-b594-f5b7ee654775'></a>\n\nHaridwar Zonal Lab: Purvi Nath Nagar, Opp. Saini Ashram, Arya Nagar, Jwalapur, Haridwar (Uttarakhand)\nE-mail: info@medibird.com | Web: medibird.com\n\n<a id='3a43c716-433d-4196-97c4-36729896e1b5'></a>\n\nSawaal Zindagi Ka Hai!\n\n<!-- PAGE BREAK -->\n\n<a id='5d11a0c1-98d7-4900-af02-afb35208758e'></a>\n\n<::logo: MedibirD\nMedibirD\nDIAGNOSTICS\nWhite text on a blue rectangular background::>\n\n<a id='51bdcbb4-2990-41bf-8db9-34ff9d352284'></a>\n\n<::logo: Prompt Home Sample Collection\n24/7 PROMPT HOME SAMPLE COLLECTION\nBlue house-shaped icon with a blood sample tube::>\n<::logo: Priority Helpline\n24/7 7076-90-90-90 PRIORITY HELPLINE\nBlue circular icon with a headset symbol::>\n\n<a id='6910ffed-28f9-493c-9d19-3454c29075d6'></a>\n\n<::logo: Unidentifiable Brand\nON-TIME EVERY TIME GUARANTEED\nA blue stopwatch with a thumbs-up icon in the center and text around the bezel.:>\n\n<a id='bd274cd4-5856-445d-b9fe-401dd0dfdfab'></a>\n\nPatient Name : Mr. RAJA\nAge/Gender : 26 Yrs. / Male\nMobile No : 7618228202\nRef Doctor : MEDIBIRD DIAGNOSTICS\nClient Name : MEDIBIRD HOME COLLECTION\n\n<a id='298a5bab-d0f1-4769-b624-7e383d7d49e4'></a>\n\nCollected : 03/11/2023 10:29:00\nReceived : 03/11/2023 12:24:19\nReported : 03/11/2023 15:27:06\nVisit Id : 5681 151022\nBarcode no : 330247125\n\n<a id='668474ab-d804-447f-94d2-659388536c2c'></a>\n\n<table id=\"1-1\">\n<tr><td id=\"1-2\" colspan=\"5\">Department of Haematology</td></tr>\n<tr><td id=\"1-3\" colspan=\"3\">Complete Blood Count (EDTA Whole Blood)</td><td id=\"1-4\" colspan=\"2\"></td></tr>\n<tr><td id=\"1-5\">Test</td><td id=\"1-6\"></td><td id=\"1-7\">Result</td><td id=\"1-8\">Unit</td><td id=\"1-9\">Biological Ref. Range</td></tr>\n<tr><td id=\"1-a\" colspan=\"5\">ABSOLUTE COUNTS</td></tr>\n<tr><td id=\"1-b\">Absolute neutrophil count\nMethod-Derived</td><td id=\"1-c\">:</td><td id=\"1-d\">1907 [L]</td><td id=\"1-e\">cells/cumm</td><td id=\"1-f\">2000-8800 cells/cumm</td></tr>\n<tr><td id=\"1-g\">Absolute lymphocyte countMethod-Derived</td><td id=\"1-h\">:</td><td id=\"1-i\">894 [L]</td><td id=\"1-j\">cells/cumm</td><td id=\"1-k\">1000-4000 cells/cumm</td></tr>\n<tr><td id=\"1-l\">Absolute monocyte countMethod-Derived</td><td id=\"1-m\">:</td><td id=\"1-n\">119</td><td id=\"1-o\">cells/cumm</td><td id=\"1-p\">100-1000 cells/cumm</td></tr>\n<tr><td id=\"1-q\">Absolute eosinophil countMethod-Derived</td><td id=\"1-r\">:</td><td id=\"1-s\">60</td><td id=\"1-t\">cells/cumm</td><td id=\"1-u\">20-500 cells/cumm</td></tr>\n<tr><td id=\"1-v\">Absolute basophils countMethod-Derived</td><td id=\"1-w\">:</td><td id=\"1-x\">0</td><td id=\"1-y\">cells/cumm</td><td id=\"1-z\">&lt;200</td></tr>\n</table>\n\n<a id='a865b729-6e69-4279-a91f-84572b5e8fa1'></a>\n\n**ESR** *(EDTA Whole Blood)*\n<table id=\"1-A\">\n<tr><td id=\"1-B\">Test</td><td id=\"1-C\">Result</td><td id=\"1-D\">Unit</td><td id=\"1-E\">Biological Ref. Range</td></tr>\n<tr><td id=\"1-F\" colspan=\"4\">ESR</td></tr>\n<tr><td id=\"1-G\">Erythrocyte sedimentation rate (ESR)</td><td id=\"1-H\">: 10</td><td id=\"1-I\">mm 1st hour</td><td id=\"1-J\">0-20 mm 1st hour</td></tr>\n<tr><td id=\"1-K\">Method-Westergreen Method</td><td id=\"1-L\"></td><td id=\"1-M\"></td><td id=\"1-N\"></td></tr>\n</table>\n\n<a id='e328a581-9b1a-47d3-8c87-996e129b3d5a'></a>\n\nMP (MalariaI Parasite) (EDTA Whole Blood)\n<table id=\"1-O\">\n<tr><td id=\"1-P\">Test</td><td id=\"1-Q\">Result</td><td id=\"1-R\">Unit</td><td id=\"1-S\">Biological Ref. Range</td></tr>\n<tr><td id=\"1-T\">MP</td><td id=\"1-U\"></td><td id=\"1-V\"></td><td id=\"1-W\"></td></tr>\n<tr><td id=\"1-X\">P/S Malaria parasite Method-Microscopy</td><td id=\"1-Y\" colspan=\"2\">: NO PARASITES ARE SEEN</td><td id=\"1-Z\"></td></tr>\n</table>\n\n<a id='d869a508-b216-4ef4-b6e0-10510e83034f'></a>\n\n<::logo: Medibird Diagnostics\nMEDIBIRD DIAGNOSTICS NEW DELHI\nCircular blue stamp with a paperclip graphic in the center.::>\n\n<a id='3289b69e-2d5e-450e-812d-587988705cea'></a>\n\n<::scan_code: Code 128\n330247125\nThis is a black and white barcode with the number 330247125 printed below it. The barcode appears clear and free of damage.::>\n\n<a id='683e394b-c10b-4099-b3d2-48207ce3c48d'></a>\n\n<::attestation: Signature\nsigned\nSignature: legible\nDr. Pankaj Pandey\nMBBS, MD (Pathology)\nA purple handwritten signature is positioned above the printed name and qualifications in the center of the image.\n::>\n\n<a id='c9c55f96-3df8-4411-8f14-a3e02ecf2d40'></a>\n\nPage 2 of 3\n\n<a id='d3978f88-bd51-4c66-94da-72825b6c8d25'></a>\n\nHaridwar Zonal Lab: Purvi Nath Nagar, Opp. Saini Ashram, Arya Nagar, Jwalapur, Haridwar (Uttarakhand)\nE-mail: info@medibird.com | Web: medibird.com\n\n<a id='615b662c-c539-40fc-ab2d-0b279951735a'></a>\n\nSawaal Zindagi Ka Hai!\n\n<!-- PAGE BREAK -->\n\n<a id='0b20c636-d873-4101-88b4-776dd6ccb8c1'></a>\n\n<::logo: MedibirD\nMedibirD\nDIAGNOSTICS\nWhite text on a blue rectangular background::>\n\n<a id='9026f58a-3860-4bc9-940b-defa68d80f1a'></a>\n\n<::logo: Prompt Home Sample Collection\n24/7 PROMPT HOME SAMPLE COLLECTION\nBlue house-shaped icon with a blood sample tube::>\n<::logo: Priority Helpline\n24/7 7076-90-90-90 PRIORITY HELPLINE\nBlue circular icon with a headset symbol::>\n\n<a id='89e0bfec-e447-48d7-bbbd-e789ee76ea91'></a>\n\n<::logo: ON-TIME EVERY TIME GUARANTEED\nON-TIME EVERY TIME GUARANTEED\nThis logo features a blue stopwatch with a thumbs-up icon in the center, encircled by the text \"ON-TIME EVERY TIME GUARANTEED\".::>\n\n<a id='57859478-b7c8-486f-8969-6ed1d1bdc9df'></a>\n\nPatient Name : Mr. RAJA\nAge/Gender : 26 Yrs. / Male\nMobile No : 7618228202\nRef Doctor : MEDIBIRD DIAGNOSTICS\nClient Name : MEDIBIRD HOME COLLECTION\n\n<a id='a1517b58-9d63-4903-97c2-cab8aa7aed8b'></a>\n\nCollected: 03/11/2023 10:29:00\nReceived: 03/11/2023 12:24:19\nReported: 03/11/2023 20:12:04\nVisit Id: 5681 151022\nBarcode no: 330247125\n\n<a id='a5f4ddf7-ff22-4ef7-8c35-d340398889db'></a>\n\n<table id=\"2-1\">\n<tr><td id=\"2-2\" colspan=\"4\">Department of Serology</td></tr>\n<tr><td id=\"2-3\" colspan=\"4\">C-Reactive Protein, quantitative ( CRP) (Serum (SST))</td></tr>\n<tr><td id=\"2-4\">Test</td><td id=\"2-5\">Result</td><td id=\"2-6\">Unit</td><td id=\"2-7\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-8\">CRP (C-Reactive Protein, quantitative) :</td><td id=\"2-9\">10.80 [H]</td><td id=\"2-a\">mg/L</td><td id=\"2-b\">0-6 mg/L</td></tr>\n<tr><td id=\"2-c\" colspan=\"4\">Dengue IgM antibodies _(Serum Sample )_</td></tr>\n<tr><td id=\"2-d\">Test</td><td id=\"2-e\">Result</td><td id=\"2-f\">Unit</td><td id=\"2-g\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-h\">Dengue IgM antibody\nMethod-Immunochromatography</td><td id=\"2-i\">Not- Detected</td><td id=\"2-j\"></td><td id=\"2-k\">Not- Detected</td></tr>\n<tr><td id=\"2-l\" colspan=\"4\">Dengue NS-1 AG (_Serum Sample_ )</td></tr>\n<tr><td id=\"2-m\">Test</td><td id=\"2-n\">Result</td><td id=\"2-o\">Unit</td><td id=\"2-p\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-q\">Dengue NS-1\nMethod-Immunochromatography</td><td id=\"2-r\">Not Detected</td><td id=\"2-s\"></td><td id=\"2-t\">Not Detected</td></tr>\n<tr><td id=\"2-u\">Typhidot IgG &amp; IgM (Serum (SST))</td><td id=\"2-v\" colspan=\"2\"></td><td id=\"2-w\"></td></tr>\n<tr><td id=\"2-x\">Test</td><td id=\"2-y\">Result</td><td id=\"2-z\">Unit</td><td id=\"2-A\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-B\">Typhidot IgG</td><td id=\"2-C\">Negative</td><td id=\"2-D\"></td><td id=\"2-E\">Negative</td></tr>\n<tr><td id=\"2-F\">METHOD : Immunochromatography</td><td id=\"2-G\"></td><td id=\"2-H\"></td><td id=\"2-I\"></td></tr>\n<tr><td id=\"2-J\">Typhidot IgM</td><td id=\"2-K\">Negative</td><td id=\"2-L\"></td><td id=\"2-M\">Negative</td></tr>\n<tr><td id=\"2-N\">METHOD : Immunochromatography</td><td id=\"2-O\"></td><td id=\"2-P\"></td><td id=\"2-Q\"></td></tr>\n<tr><td id=\"2-R\">Note - Please correlate Clinically.</td><td id=\"2-S\" colspan=\"2\">End Of Report</td><td id=\"2-T\"></td></tr>\n</table>\n------------------------------------ End Of Report ------------------------------------\n\n<a id='72139f8d-9536-4a9a-b13f-92424c2e38a2'></a>\n\n<::attestation: Signature\nsigned\nSignature: legible\nDr. Pankaj Pandey\nMBBS, MD (Pathology)\nA purple handwritten signature is positioned above the printed name and qualifications \"Dr. Pankaj Pandey MBBS, MD (Pathology)\" in the center of the image.::>\n\n<a id='68d2b0c4-cf7d-4aba-bbca-6ddbadca607d'></a>\n\n<::logo: Medibird Diagnostics\nMEDIBIRD DIAGNOSTICS NEW DELHI\nCircular blue stamp with a paperclip symbol in the center.::>\n\n<a id='ebf47d6f-d328-47e2-858d-bed4eb3f1ade'></a>\n\n<::scan_code: Code 128 Barcode\n330247125\nThis is a clear, high-quality barcode with no visible defects or obstructions.::>\n\n<a id='7de4b87d-c470-4f3d-9fae-6e883f6b2886'></a>\n\nPage 3 of 3\n\n<a id='286765ca-ea42-4cf8-9192-a9672807a840'></a>\n\nHaridwar Zonal Lab: Purvi Nath Nagar, Opp. Saini Ashram, Arya Nagar, Jwalapur, Haridwar (Uttarakhand)\nE-mail: info@medibird.com | Web: medibird.com\n\n<a id='c040db4c-44d4-4a61-b4d7-84e4b5014020'></a>\n\nSawaal Zindagi Ka Hai!",
+  "chunks": [
+    {
+      "markdown": "<a id='c2f89568-55eb-41b0-abbf-2940324644b0'></a>\n\n<::logo: MedibirD\nMedibirD\nDIAGNOSTICS\nWhite text on a blue rectangular background.::>",
+      "type": "logo",
+      "id": "c2f89568-55eb-41b0-abbf-2940324644b0",
+      "grounding": {
+        "box": {
+          "left": 0.05196516215801239,
+          "top": 0.015558529645204544,
+          "right": 0.3387857675552368,
+          "bottom": 0.08983965218067169
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='cfb42ae7-842d-485a-8080-9682e9f7ca1a'></a>\n\n<::logo: Unbranded\n24 7 PROMPT HOME SAMPLE COLLECTION\nA blue house-shaped icon with a white circular badge containing text, and a blood sample tube extending from the top right.::>",
+      "type": "logo",
+      "id": "cfb42ae7-842d-485a-8080-9682e9f7ca1a",
+      "grounding": {
+        "box": {
+          "left": 0.5410207509994507,
+          "top": 0.0013770610094070435,
+          "right": 0.6762896776199341,
+          "bottom": 0.10516293346881866
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='d67e2ebc-eead-4ed4-b553-a9d0fcb2766a'></a>\n\n<::logo: Unidentified\n24 7\n7076-90-90-90\nPRIORITY\nHELPLINE\nThe logo features a blue and white circular design with a headset icon, indicating a helpline service.::>",
+      "type": "logo",
+      "id": "d67e2ebc-eead-4ed4-b553-a9d0fcb2766a",
+      "grounding": {
+        "box": {
+          "left": 0.6843741536140442,
+          "top": 0.022463392466306686,
+          "right": 0.8100267052650452,
+          "bottom": 0.10630369186401367
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='4bf38fa4-e7e3-4006-91bf-c4bfb69c28e3'></a>\n\n<::logo: Undetermined\nON-TIME EVERY TIME GUARANTEED\nA blue stopwatch with a thumbs-up icon in the center and text around the bezel.::>",
+      "type": "logo",
+      "id": "4bf38fa4-e7e3-4006-91bf-c4bfb69c28e3",
+      "grounding": {
+        "box": {
+          "left": 0.8173286318778992,
+          "top": 0.018022462725639343,
+          "right": 0.9334532618522644,
+          "bottom": 0.10687081515789032
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='abf0c218-1730-4fb4-a0c5-fa68690af8bd'></a>\n\nPatient Name : Mr. RAJA\nAge/Gender : 26 Yrs. / Male\nMobile No : 7618228202\nRef Doctor : MEDIBIRD DIAGNOSTICS\nClient Name : MEDIBIRD HOME COLLECTION",
+      "type": "text",
+      "id": "abf0c218-1730-4fb4-a0c5-fa68690af8bd",
+      "grounding": {
+        "box": {
+          "left": 0.05297479033470154,
+          "top": 0.1283361315727234,
+          "right": 0.4609580338001251,
+          "bottom": 0.2296803891658783
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='388a9dec-f216-4fb5-9225-923cc796f75a'></a>\n\nCollected: 03/11/2023 10:29:00\nReceived: 03/11/2023 12:24:19\nReported: 03/11/2023 15:27:06\nVisit Id: 5681 151022\nBarcode no: 330247125",
+      "type": "text",
+      "id": "388a9dec-f216-4fb5-9225-923cc796f75a",
+      "grounding": {
+        "box": {
+          "left": 0.5063542127609253,
+          "top": 0.12769418954849243,
+          "right": 0.7974890470504761,
+          "bottom": 0.22971099615097046
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='7162d4ac-c61c-4fe0-b5ef-9041bc1774d6'></a>\n\n<table id=\"0-1\">\n<tr><td id=\"0-2\" colspan=\"4\">Department of Haematology</td></tr>\n<tr><td id=\"0-3\" colspan=\"4\">Complete Blood Count (EDTA Whole Blood)</td></tr>\n<tr><td id=\"0-4\">Test</td><td id=\"0-5\">Result</td><td id=\"0-6\">Unit</td><td id=\"0-7\">Biological Ref. Range</td></tr>\n<tr><td id=\"0-8\">Haemoglobin\nMethod-Spectrophotometry</td><td id=\"0-9\">12.7</td><td id=\"0-a\">g/dl</td><td id=\"0-b\">11-14 g/dl</td></tr>\n<tr><td id=\"0-c\">RBC Count</td><td id=\"0-d\">4.71</td><td id=\"0-e\">million/\u00b5l</td><td id=\"0-f\">3.8-4.8 million/\u00b5l</td></tr>\n<tr><td id=\"0-g\">Method-Electrical Impedance</td><td id=\"0-h\"></td><td id=\"0-i\"></td><td id=\"0-j\"></td></tr>\n<tr><td id=\"0-k\">Haematocrit (PCV/HCT)\nMethod-Derived</td><td id=\"0-l\">36.5</td><td id=\"0-m\">%</td><td id=\"0-n\">32-54 %</td></tr>\n<tr><td id=\"0-o\">Mean Corpuscular Volume (MCV)\nMethod-Derived</td><td id=\"0-p\">77.6 [L]</td><td id=\"0-q\">fl</td><td id=\"0-r\">80.0-96.0 fl</td></tr>\n<tr><td id=\"0-s\">Mean Corpuscular Haemoglobin MCH\nMethod-Derived</td><td id=\"0-t\">26.9 [L]</td><td id=\"0-u\">Pg</td><td id=\"0-v\">27-33 Pg</td></tr>\n<tr><td id=\"0-w\">Mean Corpuscular Haem. Conc. MCHC</td><td id=\"0-x\">34.7</td><td id=\"0-y\">g/dl</td><td id=\"0-z\">32-36 g/dl</td></tr>\n<tr><td id=\"0-A\">Method-Derived</td><td id=\"0-B\"></td><td id=\"0-C\"></td><td id=\"0-D\"></td></tr>\n<tr><td id=\"0-E\">RDW-CV\nMethod-Derived</td><td id=\"0-F\">14.5</td><td id=\"0-G\">%</td><td id=\"0-H\">11.0-17.0 %</td></tr>\n<tr><td id=\"0-I\">RDW-SD\nMethod-Derived</td><td id=\"0-J\">39.7</td><td id=\"0-K\">fL</td><td id=\"0-L\">39-46 fL</td></tr>\n<tr><td id=\"0-M\">MPV</td><td id=\"0-N\">9.4</td><td id=\"0-O\">fL</td><td id=\"0-P\">7.0-10.0 fL</td></tr>\n<tr><td id=\"0-Q\">Method-Derived</td><td id=\"0-R\"></td><td id=\"0-S\"></td><td id=\"0-T\"></td></tr>\n<tr><td id=\"0-U\">PDW\nMethod-Derived</td><td id=\"0-V\">10.7</td><td id=\"0-W\">fL</td><td id=\"0-X\">9-15 fL</td></tr>\n<tr><td id=\"0-Y\">Total Leukocytes Count\nMethod-Electrical Impedance</td><td id=\"0-Z\">2980 [L]</td><td id=\"0-10\">/cumm</td><td id=\"0-11\">4000-10000 /cumm</td></tr>\n<tr><td id=\"0-12\">Platelet Count\nMethod-Electrical Impedance/Microscopy</td><td id=\"0-13\">2.05</td><td id=\"0-14\">Lakhs/cumm</td><td id=\"0-15\">1.5-4.50 Lakhs/cumm</td></tr>\n<tr><td id=\"0-16\" colspan=\"3\">DIFFERENTIAL COUNT</td><td id=\"0-17\"></td></tr>\n<tr><td id=\"0-18\">Neutrophils\nMethod-Flowcytometry /microscopy</td><td id=\"0-19\">64</td><td id=\"0-1a\">%</td><td id=\"0-1b\">40-80 %</td></tr>\n<tr><td id=\"0-1c\">Lymphocytes Method-Flowcytometry /microscopy</td><td id=\"0-1d\">30</td><td id=\"0-1e\">%</td><td id=\"0-1f\">20-40 %</td></tr>\n<tr><td id=\"0-1g\">Eosoniphils Method-Flowcytometry /microscopy</td><td id=\"0-1h\">02</td><td id=\"0-1i\">%</td><td id=\"0-1j\">1-6 %</td></tr>\n<tr><td id=\"0-1k\">Monocytes Method-Flowcytometry /microscopy</td><td id=\"0-1l\">04</td><td id=\"0-1m\">%</td><td id=\"0-1n\">2-10 %</td></tr>\n<tr><td id=\"0-1o\">Basophils</td><td id=\"0-1p\">00</td><td id=\"0-1q\">%</td><td id=\"0-1r\">0-1 %</td></tr>\n<tr><td id=\"0-1s\">Method-Flowcytometry /microscopy</td><td id=\"0-1t\"></td><td id=\"0-1u\"></td><td id=\"0-1v\"></td></tr>\n</table>",
+      "type": "table",
+      "id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6",
+      "grounding": {
+        "box": {
+          "left": 0.05132460594177246,
+          "top": 0.23402467370033264,
+          "right": 0.9516834020614624,
+          "bottom": 0.7975133657455444
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='bc38fa09-8c4b-4a79-b72e-c51d00fa461a'></a>\n\n<::attestation: Signature\nsigned\nSignature: legible\nDr. Pankaj Pandey\nMBBS, MD (Pathology)\nA purple handwritten signature is positioned above the printed name and qualifications \"Dr. Pankaj Pandey MBBS, MD (Pathology)\" in the center of the image.::>",
+      "type": "attestation",
+      "id": "bc38fa09-8c4b-4a79-b72e-c51d00fa461a",
+      "grounding": {
+        "box": {
+          "left": 0.03971094638109207,
+          "top": 0.8410579562187195,
+          "right": 0.22760146856307983,
+          "bottom": 0.9105255007743835
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='5456dd36-eda9-455b-9930-f580a0dca49d'></a>\n\n<::logo: Medibird Diagnostics\nMEDIBIRD DIAGNOSTICS NEW DELHI\nA circular blue stamp with text around the perimeter and a diagonal line through the center, with the word \"Sign\" on a paperclip icon in the middle::>",
+      "type": "logo",
+      "id": "5456dd36-eda9-455b-9930-f580a0dca49d",
+      "grounding": {
+        "box": {
+          "left": 0.8929030895233154,
+          "top": 0.7991963028907776,
+          "right": 0.9858548641204834,
+          "bottom": 0.862788736820221
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='f1b61596-642f-44e1-8d33-2df2f9695269'></a>\n\n<::scan_code: Code 128\n330247125\nThis is a black and white barcode with the number 330247125 printed below it.::>",
+      "type": "scan_code",
+      "id": "f1b61596-642f-44e1-8d33-2df2f9695269",
+      "grounding": {
+        "box": {
+          "left": 0.7829760909080505,
+          "top": 0.8645457029342651,
+          "right": 0.9980388283729553,
+          "bottom": 0.9181206226348877
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='53fc7eb5-4e61-474e-904d-1dcf1bce21f8'></a>\n\nPage 1 of 3",
+      "type": "marginalia",
+      "id": "53fc7eb5-4e61-474e-904d-1dcf1bce21f8",
+      "grounding": {
+        "box": {
+          "left": 0.45498815178871155,
+          "top": 0.9264072775840759,
+          "right": 0.5563117265701294,
+          "bottom": 0.9461217522621155
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='37070f47-0f36-4e7f-b594-f5b7ee654775'></a>\n\nHaridwar Zonal Lab: Purvi Nath Nagar, Opp. Saini Ashram, Arya Nagar, Jwalapur, Haridwar (Uttarakhand)\nE-mail: info@medibird.com | Web: medibird.com",
+      "type": "text",
+      "id": "37070f47-0f36-4e7f-b594-f5b7ee654775",
+      "grounding": {
+        "box": {
+          "left": 0.022619009017944336,
+          "top": 0.9577009081840515,
+          "right": 0.6224167346954346,
+          "bottom": 0.9844508767127991
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='3a43c716-433d-4196-97c4-36729896e1b5'></a>\n\nSawaal Zindagi Ka Hai!",
+      "type": "text",
+      "id": "3a43c716-433d-4196-97c4-36729896e1b5",
+      "grounding": {
+        "box": {
+          "left": 0.7103896141052246,
+          "top": 0.9616373181343079,
+          "right": 0.9681165218353271,
+          "bottom": 0.9855939745903015
+        },
+        "page": 0
+      }
+    },
+    {
+      "markdown": "<a id='5d11a0c1-98d7-4900-af02-afb35208758e'></a>\n\n<::logo: MedibirD\nMedibirD\nDIAGNOSTICS\nWhite text on a blue rectangular background::>",
+      "type": "logo",
+      "id": "5d11a0c1-98d7-4900-af02-afb35208758e",
+      "grounding": {
+        "box": {
+          "left": 0.051558464765548706,
+          "top": 0.015261504799127579,
+          "right": 0.33903196454048157,
+          "bottom": 0.09028984606266022
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='51bdcbb4-2990-41bf-8db9-34ff9d352284'></a>\n\n<::logo: Prompt Home Sample Collection\n24/7 PROMPT HOME SAMPLE COLLECTION\nBlue house-shaped icon with a blood sample tube::>\n<::logo: Priority Helpline\n24/7 7076-90-90-90 PRIORITY HELPLINE\nBlue circular icon with a headset symbol::>",
+      "type": "logo",
+      "id": "51bdcbb4-2990-41bf-8db9-34ff9d352284",
+      "grounding": {
+        "box": {
+          "left": 0.5407529473304749,
+          "top": 0.0014810189604759216,
+          "right": 0.8096476197242737,
+          "bottom": 0.1069229394197464
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='6910ffed-28f9-493c-9d19-3454c29075d6'></a>\n\n<::logo: Unidentifiable Brand\nON-TIME EVERY TIME GUARANTEED\nA blue stopwatch with a thumbs-up icon in the center and text around the bezel.:>",
+      "type": "logo",
+      "id": "6910ffed-28f9-493c-9d19-3454c29075d6",
+      "grounding": {
+        "box": {
+          "left": 0.8167884349822998,
+          "top": 0.017115719616413116,
+          "right": 0.9338504076004028,
+          "bottom": 0.10678760707378387
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='bd274cd4-5856-445d-b9fe-401dd0dfdfab'></a>\n\nPatient Name : Mr. RAJA\nAge/Gender : 26 Yrs. / Male\nMobile No : 7618228202\nRef Doctor : MEDIBIRD DIAGNOSTICS\nClient Name : MEDIBIRD HOME COLLECTION",
+      "type": "text",
+      "id": "bd274cd4-5856-445d-b9fe-401dd0dfdfab",
+      "grounding": {
+        "box": {
+          "left": 0.05266484618186951,
+          "top": 0.12785309553146362,
+          "right": 0.46179482340812683,
+          "bottom": 0.2299511432647705
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='298a5bab-d0f1-4769-b624-7e383d7d49e4'></a>\n\nCollected : 03/11/2023 10:29:00\nReceived : 03/11/2023 12:24:19\nReported : 03/11/2023 15:27:06\nVisit Id : 5681 151022\nBarcode no : 330247125",
+      "type": "text",
+      "id": "298a5bab-d0f1-4769-b624-7e383d7d49e4",
+      "grounding": {
+        "box": {
+          "left": 0.5062057375907898,
+          "top": 0.1274382770061493,
+          "right": 0.7973158955574036,
+          "bottom": 0.2300473153591156
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='668474ab-d804-447f-94d2-659388536c2c'></a>\n\n<table id=\"1-1\">\n<tr><td id=\"1-2\" colspan=\"5\">Department of Haematology</td></tr>\n<tr><td id=\"1-3\" colspan=\"3\">Complete Blood Count (EDTA Whole Blood)</td><td id=\"1-4\" colspan=\"2\"></td></tr>\n<tr><td id=\"1-5\">Test</td><td id=\"1-6\"></td><td id=\"1-7\">Result</td><td id=\"1-8\">Unit</td><td id=\"1-9\">Biological Ref. Range</td></tr>\n<tr><td id=\"1-a\" colspan=\"5\">ABSOLUTE COUNTS</td></tr>\n<tr><td id=\"1-b\">Absolute neutrophil count\nMethod-Derived</td><td id=\"1-c\">:</td><td id=\"1-d\">1907 [L]</td><td id=\"1-e\">cells/cumm</td><td id=\"1-f\">2000-8800 cells/cumm</td></tr>\n<tr><td id=\"1-g\">Absolute lymphocyte countMethod-Derived</td><td id=\"1-h\">:</td><td id=\"1-i\">894 [L]</td><td id=\"1-j\">cells/cumm</td><td id=\"1-k\">1000-4000 cells/cumm</td></tr>\n<tr><td id=\"1-l\">Absolute monocyte countMethod-Derived</td><td id=\"1-m\">:</td><td id=\"1-n\">119</td><td id=\"1-o\">cells/cumm</td><td id=\"1-p\">100-1000 cells/cumm</td></tr>\n<tr><td id=\"1-q\">Absolute eosinophil countMethod-Derived</td><td id=\"1-r\">:</td><td id=\"1-s\">60</td><td id=\"1-t\">cells/cumm</td><td id=\"1-u\">20-500 cells/cumm</td></tr>\n<tr><td id=\"1-v\">Absolute basophils countMethod-Derived</td><td id=\"1-w\">:</td><td id=\"1-x\">0</td><td id=\"1-y\">cells/cumm</td><td id=\"1-z\">&lt;200</td></tr>\n</table>",
+      "type": "table",
+      "id": "668474ab-d804-447f-94d2-659388536c2c",
+      "grounding": {
+        "box": {
+          "left": 0.052685827016830444,
+          "top": 0.23501178622245789,
+          "right": 0.9511847496032715,
+          "bottom": 0.47836270928382874
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='a865b729-6e69-4279-a91f-84572b5e8fa1'></a>\n\n**ESR** *(EDTA Whole Blood)*\n<table id=\"1-A\">\n<tr><td id=\"1-B\">Test</td><td id=\"1-C\">Result</td><td id=\"1-D\">Unit</td><td id=\"1-E\">Biological Ref. Range</td></tr>\n<tr><td id=\"1-F\" colspan=\"4\">ESR</td></tr>\n<tr><td id=\"1-G\">Erythrocyte sedimentation rate (ESR)</td><td id=\"1-H\">: 10</td><td id=\"1-I\">mm 1st hour</td><td id=\"1-J\">0-20 mm 1st hour</td></tr>\n<tr><td id=\"1-K\">Method-Westergreen Method</td><td id=\"1-L\"></td><td id=\"1-M\"></td><td id=\"1-N\"></td></tr>\n</table>",
+      "type": "table",
+      "id": "a865b729-6e69-4279-a91f-84572b5e8fa1",
+      "grounding": {
+        "box": {
+          "left": 0.0511496365070343,
+          "top": 0.5011084079742432,
+          "right": 0.8909903764724731,
+          "bottom": 0.597022533416748
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='e328a581-9b1a-47d3-8c87-996e129b3d5a'></a>\n\nMP (MalariaI Parasite) (EDTA Whole Blood)\n<table id=\"1-O\">\n<tr><td id=\"1-P\">Test</td><td id=\"1-Q\">Result</td><td id=\"1-R\">Unit</td><td id=\"1-S\">Biological Ref. Range</td></tr>\n<tr><td id=\"1-T\">MP</td><td id=\"1-U\"></td><td id=\"1-V\"></td><td id=\"1-W\"></td></tr>\n<tr><td id=\"1-X\">P/S Malaria parasite Method-Microscopy</td><td id=\"1-Y\" colspan=\"2\">: NO PARASITES ARE SEEN</td><td id=\"1-Z\"></td></tr>\n</table>",
+      "type": "table",
+      "id": "e328a581-9b1a-47d3-8c87-996e129b3d5a",
+      "grounding": {
+        "box": {
+          "left": 0.05075123906135559,
+          "top": 0.6128441691398621,
+          "right": 0.8895062208175659,
+          "bottom": 0.7089387774467468
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='d869a508-b216-4ef4-b6e0-10510e83034f'></a>\n\n<::logo: Medibird Diagnostics\nMEDIBIRD DIAGNOSTICS NEW DELHI\nCircular blue stamp with a paperclip graphic in the center.::>",
+      "type": "logo",
+      "id": "d869a508-b216-4ef4-b6e0-10510e83034f",
+      "grounding": {
+        "box": {
+          "left": 0.8910233974456787,
+          "top": 0.7977825403213501,
+          "right": 0.9876012802124023,
+          "bottom": 0.8625885248184204
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='3289b69e-2d5e-450e-812d-587988705cea'></a>\n\n<::scan_code: Code 128\n330247125\nThis is a black and white barcode with the number 330247125 printed below it. The barcode appears clear and free of damage.::>",
+      "type": "scan_code",
+      "id": "3289b69e-2d5e-450e-812d-587988705cea",
+      "grounding": {
+        "box": {
+          "left": 0.7808800339698792,
+          "top": 0.8642890453338623,
+          "right": 0.9984363913536072,
+          "bottom": 0.9188213348388672
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='683e394b-c10b-4099-b3d2-48207ce3c48d'></a>\n\n<::attestation: Signature\nsigned\nSignature: legible\nDr. Pankaj Pandey\nMBBS, MD (Pathology)\nA purple handwritten signature is positioned above the printed name and qualifications in the center of the image.\n::>",
+      "type": "attestation",
+      "id": "683e394b-c10b-4099-b3d2-48207ce3c48d",
+      "grounding": {
+        "box": {
+          "left": 0.03829994797706604,
+          "top": 0.8404306173324585,
+          "right": 0.22829529643058777,
+          "bottom": 0.9112662076950073
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='c9c55f96-3df8-4411-8f14-a3e02ecf2d40'></a>\n\nPage 2 of 3",
+      "type": "marginalia",
+      "id": "c9c55f96-3df8-4411-8f14-a3e02ecf2d40",
+      "grounding": {
+        "box": {
+          "left": 0.45511943101882935,
+          "top": 0.9261603951454163,
+          "right": 0.5558217167854309,
+          "bottom": 0.9464522004127502
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='d3978f88-bd51-4c66-94da-72825b6c8d25'></a>\n\nHaridwar Zonal Lab: Purvi Nath Nagar, Opp. Saini Ashram, Arya Nagar, Jwalapur, Haridwar (Uttarakhand)\nE-mail: info@medibird.com | Web: medibird.com",
+      "type": "text",
+      "id": "d3978f88-bd51-4c66-94da-72825b6c8d25",
+      "grounding": {
+        "box": {
+          "left": 0.021815955638885498,
+          "top": 0.9570788741111755,
+          "right": 0.6237966418266296,
+          "bottom": 0.9850538372993469
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='615b662c-c539-40fc-ab2d-0b279951735a'></a>\n\nSawaal Zindagi Ka Hai!",
+      "type": "text",
+      "id": "615b662c-c539-40fc-ab2d-0b279951735a",
+      "grounding": {
+        "box": {
+          "left": 0.7096282243728638,
+          "top": 0.960784912109375,
+          "right": 0.9690061807632446,
+          "bottom": 0.98624587059021
+        },
+        "page": 1
+      }
+    },
+    {
+      "markdown": "<a id='0b20c636-d873-4101-88b4-776dd6ccb8c1'></a>\n\n<::logo: MedibirD\nMedibirD\nDIAGNOSTICS\nWhite text on a blue rectangular background::>",
+      "type": "logo",
+      "id": "0b20c636-d873-4101-88b4-776dd6ccb8c1",
+      "grounding": {
+        "box": {
+          "left": 0.05142007768154144,
+          "top": 0.015158850699663162,
+          "right": 0.3390975594520569,
+          "bottom": 0.0903342217206955
+        },
+        "page": 2
+      }
+    },
+    {
+      "markdown": "<a id='9026f58a-3860-4bc9-940b-defa68d80f1a'></a>\n\n<::logo: Prompt Home Sample Collection\n24/7 PROMPT HOME SAMPLE COLLECTION\nBlue house-shaped icon with a blood sample tube::>\n<::logo: Priority Helpline\n24/7 7076-90-90-90 PRIORITY HELPLINE\nBlue circular icon with a headset symbol::>",
+      "type": "logo",
+      "id": "9026f58a-3860-4bc9-940b-defa68d80f1a",
+      "grounding": {
+        "box": {
+          "left": 0.5405243039131165,
+          "top": 0.0014303699135780334,
+          "right": 0.8102064728736877,
+          "bottom": 0.10685812681913376
+        },
+        "page": 2
+      }
+    },
+    {
+      "markdown": "<a id='89e0bfec-e447-48d7-bbbd-e789ee76ea91'></a>\n\n<::logo: ON-TIME EVERY TIME GUARANTEED\nON-TIME EVERY TIME GUARANTEED\nThis logo features a blue stopwatch with a thumbs-up icon in the center, encircled by the text \"ON-TIME EVERY TIME GUARANTEED\".::>",
+      "type": "logo",
+      "id": "89e0bfec-e447-48d7-bbbd-e789ee76ea91",
+      "grounding": {
+        "box": {
+          "left": 0.8168373703956604,
+          "top": 0.01720457151532173,
+          "right": 0.9336747527122498,
+          "bottom": 0.10687319934368134
+        },
+        "page": 2
+      }
+    },
+    {
+      "markdown": "<a id='57859478-b7c8-486f-8969-6ed1d1bdc9df'></a>\n\nPatient Name : Mr. RAJA\nAge/Gender : 26 Yrs. / Male\nMobile No : 7618228202\nRef Doctor : MEDIBIRD DIAGNOSTICS\nClient Name : MEDIBIRD HOME COLLECTION",
+      "type": "text",
+      "id": "57859478-b7c8-486f-8969-6ed1d1bdc9df",
+      "grounding": {
+        "box": {
+          "left": 0.051644131541252136,
+          "top": 0.1276124119758606,
+          "right": 0.4633512496948242,
+          "bottom": 0.23033586144447327
+        },
+        "page": 2
+      }
+    },
+    {
+      "markdown": "<a id='a1517b58-9d63-4903-97c2-cab8aa7aed8b'></a>\n\nCollected: 03/11/2023 10:29:00\nReceived: 03/11/2023 12:24:19\nReported: 03/11/2023 20:12:04\nVisit Id: 5681 151022\nBarcode no: 330247125",
+      "type": "text",
+      "id": "a1517b58-9d63-4903-97c2-cab8aa7aed8b",
+      "grounding": {
+        "box": {
+          "left": 0.5055925250053406,
+          "top": 0.12728895246982574,
+          "right": 0.7983031868934631,
+          "bottom": 0.2301429659128189
+        },
+        "page": 2
+      }
+    },
+    {
+      "markdown": "<a id='a5f4ddf7-ff22-4ef7-8c35-d340398889db'></a>\n\n<table id=\"2-1\">\n<tr><td id=\"2-2\" colspan=\"4\">Department of Serology</td></tr>\n<tr><td id=\"2-3\" colspan=\"4\">C-Reactive Protein, quantitative ( CRP) (Serum (SST))</td></tr>\n<tr><td id=\"2-4\">Test</td><td id=\"2-5\">Result</td><td id=\"2-6\">Unit</td><td id=\"2-7\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-8\">CRP (C-Reactive Protein, quantitative) :</td><td id=\"2-9\">10.80 [H]</td><td id=\"2-a\">mg/L</td><td id=\"2-b\">0-6 mg/L</td></tr>\n<tr><td id=\"2-c\" colspan=\"4\">Dengue IgM antibodies _(Serum Sample )_</td></tr>\n<tr><td id=\"2-d\">Test</td><td id=\"2-e\">Result</td><td id=\"2-f\">Unit</td><td id=\"2-g\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-h\">Dengue IgM antibody\nMethod-Immunochromatography</td><td id=\"2-i\">Not- Detected</td><td id=\"2-j\"></td><td id=\"2-k\">Not- Detected</td></tr>\n<tr><td id=\"2-l\" colspan=\"4\">Dengue NS-1 AG (_Serum Sample_ )</td></tr>\n<tr><td id=\"2-m\">Test</td><td id=\"2-n\">Result</td><td id=\"2-o\">Unit</td><td id=\"2-p\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-q\">Dengue NS-1\nMethod-Immunochromatography</td><td id=\"2-r\">Not Detected</td><td id=\"2-s\"></td><td id=\"2-t\">Not Detected</td></tr>\n<tr><td id=\"2-u\">Typhidot IgG &amp; IgM (Serum (SST))</td><td id=\"2-v\" colspan=\"2\"></td><td id=\"2-w\"></td></tr>\n<tr><td id=\"2-x\">Test</td><td id=\"2-y\">Result</td><td id=\"2-z\">Unit</td><td id=\"2-A\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-B\">Typhidot IgG</td><td id=\"2-C\">Negative</td><td id=\"2-D\"></td><td id=\"2-E\">Negative</td></tr>\n<tr><td id=\"2-F\">METHOD : Immunochromatography</td><td id=\"2-G\"></td><td id=\"2-H\"></td><td id=\"2-I\"></td></tr>\n<tr><td id=\"2-J\">Typhidot IgM</td><td id=\"2-K\">Negative</td><td id=\"2-L\"></td><td id=\"2-M\">Negative</td></tr>\n<tr><td id=\"2-N\">METHOD : Immunochromatography</td><td id=\"2-O\"></td><td id=\"2-P\"></td><td id=\"2-Q\"></td></tr>\n<tr><td id=\"2-R\">Note - Please correlate Clinically.</td><td id=\"2-S\" colspan=\"2\">End Of Report</td><td id=\"2-T\"></td></tr>\n</table>\n------------------------------------ End Of Report ------------------------------------",
+      "type": "table",
+      "id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db",
+      "grounding": {
+        "box": {
+          "left": 0.050752192735672,
+          "top": 0.2342672199010849,
+          "right": 0.9525847434997559,
+          "bottom": 0.6836374402046204
+        },
+        "page": 2
+      }
+    },
+    {
+      "markdown": "<a id='72139f8d-9536-4a9a-b13f-92424c2e38a2'></a>\n\n<::attestation: Signature\nsigned\nSignature: legible\nDr. Pankaj Pandey\nMBBS, MD (Pathology)\nA purple handwritten signature is positioned above the printed name and qualifications \"Dr. Pankaj Pandey MBBS, MD (Pathology)\" in the center of the image.::>",
+      "type": "attestation",
+      "id": "72139f8d-9536-4a9a-b13f-92424c2e38a2",
+      "grounding": {
+        "box": {
+          "left": 0.038659945130348206,
+          "top": 0.840324342250824,
+          "right": 0.22859640419483185,
+          "bottom": 0.9110738635063171
+        },
+        "page": 2
+      }
+    },
+    {
+      "markdown": "<a id='68d2b0c4-cf7d-4aba-bbca-6ddbadca607d'></a>\n\n<::logo: Medibird Diagnostics\nMEDIBIRD DIAGNOSTICS NEW DELHI\nCircular blue stamp with a paperclip symbol in the center.::>",
+      "type": "logo",
+      "id": "68d2b0c4-cf7d-4aba-bbca-6ddbadca607d",
+      "grounding": {
+        "box": {
+          "left": 0.8917310833930969,
+          "top": 0.7982231974601746,
+          "right": 0.9867996573448181,
+          "bottom": 0.8628714680671692
+        },
+        "page": 2
+      }
+    },
+    {
+      "markdown": "<a id='ebf47d6f-d328-47e2-858d-bed4eb3f1ade'></a>\n\n<::scan_code: Code 128 Barcode\n330247125\nThis is a clear, high-quality barcode with no visible defects or obstructions.::>",
+      "type": "scan_code",
+      "id": "ebf47d6f-d328-47e2-858d-bed4eb3f1ade",
+      "grounding": {
+        "box": {
+          "left": 0.7822906970977783,
+          "top": 0.8644378185272217,
+          "right": 0.9985066652297974,
+          "bottom": 0.9184654951095581
+        },
+        "page": 2
+      }
+    },
+    {
+      "markdown": "<a id='7de4b87d-c470-4f3d-9fae-6e883f6b2886'></a>\n\nPage 3 of 3",
+      "type": "marginalia",
+      "id": "7de4b87d-c470-4f3d-9fae-6e883f6b2886",
+      "grounding": {
+        "box": {
+          "left": 0.4549126625061035,
+          "top": 0.9263660311698914,
+          "right": 0.5559799671173096,
+          "bottom": 0.9460154175758362
+        },
+        "page": 2
+      }
+    },
+    {
+      "markdown": "<a id='286765ca-ea42-4cf8-9192-a9672807a840'></a>\n\nHaridwar Zonal Lab: Purvi Nath Nagar, Opp. Saini Ashram, Arya Nagar, Jwalapur, Haridwar (Uttarakhand)\nE-mail: info@medibird.com | Web: medibird.com",
+      "type": "text",
+      "id": "286765ca-ea42-4cf8-9192-a9672807a840",
+      "grounding": {
+        "box": {
+          "left": 0.02196645736694336,
+          "top": 0.9574502110481262,
+          "right": 0.6228215098381042,
+          "bottom": 0.9846944212913513
+        },
+        "page": 2
+      }
+    },
+    {
+      "markdown": "<a id='c040db4c-44d4-4a61-b4d7-84e4b5014020'></a>\n\nSawaal Zindagi Ka Hai!",
+      "type": "text",
+      "id": "c040db4c-44d4-4a61-b4d7-84e4b5014020",
+      "grounding": {
+        "box": {
+          "left": 0.7097829580307007,
+          "top": 0.9612877368927002,
+          "right": 0.968783974647522,
+          "bottom": 0.9859226942062378
+        },
+        "page": 2
+      }
+    }
+  ],
+  "splits": [
+    {
+      "class": "full",
+      "identifier": "full",
+      "pages": [
+        0,
+        1,
+        2
+      ],
+      "markdown": "<a id='c2f89568-55eb-41b0-abbf-2940324644b0'></a>\n\n<::logo: MedibirD\nMedibirD\nDIAGNOSTICS\nWhite text on a blue rectangular background.::>\n\n<a id='cfb42ae7-842d-485a-8080-9682e9f7ca1a'></a>\n\n<::logo: Unbranded\n24 7 PROMPT HOME SAMPLE COLLECTION\nA blue house-shaped icon with a white circular badge containing text, and a blood sample tube extending from the top right.::>\n\n<a id='d67e2ebc-eead-4ed4-b553-a9d0fcb2766a'></a>\n\n<::logo: Unidentified\n24 7\n7076-90-90-90\nPRIORITY\nHELPLINE\nThe logo features a blue and white circular design with a headset icon, indicating a helpline service.::>\n\n<a id='4bf38fa4-e7e3-4006-91bf-c4bfb69c28e3'></a>\n\n<::logo: Undetermined\nON-TIME EVERY TIME GUARANTEED\nA blue stopwatch with a thumbs-up icon in the center and text around the bezel.::>\n\n<a id='abf0c218-1730-4fb4-a0c5-fa68690af8bd'></a>\n\nPatient Name : Mr. RAJA\nAge/Gender : 26 Yrs. / Male\nMobile No : 7618228202\nRef Doctor : MEDIBIRD DIAGNOSTICS\nClient Name : MEDIBIRD HOME COLLECTION\n\n<a id='388a9dec-f216-4fb5-9225-923cc796f75a'></a>\n\nCollected: 03/11/2023 10:29:00\nReceived: 03/11/2023 12:24:19\nReported: 03/11/2023 15:27:06\nVisit Id: 5681 151022\nBarcode no: 330247125\n\n<a id='7162d4ac-c61c-4fe0-b5ef-9041bc1774d6'></a>\n\n<table id=\"0-1\">\n<tr><td id=\"0-2\" colspan=\"4\">Department of Haematology</td></tr>\n<tr><td id=\"0-3\" colspan=\"4\">Complete Blood Count (EDTA Whole Blood)</td></tr>\n<tr><td id=\"0-4\">Test</td><td id=\"0-5\">Result</td><td id=\"0-6\">Unit</td><td id=\"0-7\">Biological Ref. Range</td></tr>\n<tr><td id=\"0-8\">Haemoglobin\nMethod-Spectrophotometry</td><td id=\"0-9\">12.7</td><td id=\"0-a\">g/dl</td><td id=\"0-b\">11-14 g/dl</td></tr>\n<tr><td id=\"0-c\">RBC Count</td><td id=\"0-d\">4.71</td><td id=\"0-e\">million/\u00b5l</td><td id=\"0-f\">3.8-4.8 million/\u00b5l</td></tr>\n<tr><td id=\"0-g\">Method-Electrical Impedance</td><td id=\"0-h\"></td><td id=\"0-i\"></td><td id=\"0-j\"></td></tr>\n<tr><td id=\"0-k\">Haematocrit (PCV/HCT)\nMethod-Derived</td><td id=\"0-l\">36.5</td><td id=\"0-m\">%</td><td id=\"0-n\">32-54 %</td></tr>\n<tr><td id=\"0-o\">Mean Corpuscular Volume (MCV)\nMethod-Derived</td><td id=\"0-p\">77.6 [L]</td><td id=\"0-q\">fl</td><td id=\"0-r\">80.0-96.0 fl</td></tr>\n<tr><td id=\"0-s\">Mean Corpuscular Haemoglobin MCH\nMethod-Derived</td><td id=\"0-t\">26.9 [L]</td><td id=\"0-u\">Pg</td><td id=\"0-v\">27-33 Pg</td></tr>\n<tr><td id=\"0-w\">Mean Corpuscular Haem. Conc. MCHC</td><td id=\"0-x\">34.7</td><td id=\"0-y\">g/dl</td><td id=\"0-z\">32-36 g/dl</td></tr>\n<tr><td id=\"0-A\">Method-Derived</td><td id=\"0-B\"></td><td id=\"0-C\"></td><td id=\"0-D\"></td></tr>\n<tr><td id=\"0-E\">RDW-CV\nMethod-Derived</td><td id=\"0-F\">14.5</td><td id=\"0-G\">%</td><td id=\"0-H\">11.0-17.0 %</td></tr>\n<tr><td id=\"0-I\">RDW-SD\nMethod-Derived</td><td id=\"0-J\">39.7</td><td id=\"0-K\">fL</td><td id=\"0-L\">39-46 fL</td></tr>\n<tr><td id=\"0-M\">MPV</td><td id=\"0-N\">9.4</td><td id=\"0-O\">fL</td><td id=\"0-P\">7.0-10.0 fL</td></tr>\n<tr><td id=\"0-Q\">Method-Derived</td><td id=\"0-R\"></td><td id=\"0-S\"></td><td id=\"0-T\"></td></tr>\n<tr><td id=\"0-U\">PDW\nMethod-Derived</td><td id=\"0-V\">10.7</td><td id=\"0-W\">fL</td><td id=\"0-X\">9-15 fL</td></tr>\n<tr><td id=\"0-Y\">Total Leukocytes Count\nMethod-Electrical Impedance</td><td id=\"0-Z\">2980 [L]</td><td id=\"0-10\">/cumm</td><td id=\"0-11\">4000-10000 /cumm</td></tr>\n<tr><td id=\"0-12\">Platelet Count\nMethod-Electrical Impedance/Microscopy</td><td id=\"0-13\">2.05</td><td id=\"0-14\">Lakhs/cumm</td><td id=\"0-15\">1.5-4.50 Lakhs/cumm</td></tr>\n<tr><td id=\"0-16\" colspan=\"3\">DIFFERENTIAL COUNT</td><td id=\"0-17\"></td></tr>\n<tr><td id=\"0-18\">Neutrophils\nMethod-Flowcytometry /microscopy</td><td id=\"0-19\">64</td><td id=\"0-1a\">%</td><td id=\"0-1b\">40-80 %</td></tr>\n<tr><td id=\"0-1c\">Lymphocytes Method-Flowcytometry /microscopy</td><td id=\"0-1d\">30</td><td id=\"0-1e\">%</td><td id=\"0-1f\">20-40 %</td></tr>\n<tr><td id=\"0-1g\">Eosoniphils Method-Flowcytometry /microscopy</td><td id=\"0-1h\">02</td><td id=\"0-1i\">%</td><td id=\"0-1j\">1-6 %</td></tr>\n<tr><td id=\"0-1k\">Monocytes Method-Flowcytometry /microscopy</td><td id=\"0-1l\">04</td><td id=\"0-1m\">%</td><td id=\"0-1n\">2-10 %</td></tr>\n<tr><td id=\"0-1o\">Basophils</td><td id=\"0-1p\">00</td><td id=\"0-1q\">%</td><td id=\"0-1r\">0-1 %</td></tr>\n<tr><td id=\"0-1s\">Method-Flowcytometry /microscopy</td><td id=\"0-1t\"></td><td id=\"0-1u\"></td><td id=\"0-1v\"></td></tr>\n</table>\n\n<a id='bc38fa09-8c4b-4a79-b72e-c51d00fa461a'></a>\n\n<::attestation: Signature\nsigned\nSignature: legible\nDr. Pankaj Pandey\nMBBS, MD (Pathology)\nA purple handwritten signature is positioned above the printed name and qualifications \"Dr. Pankaj Pandey MBBS, MD (Pathology)\" in the center of the image.::>\n\n<a id='5456dd36-eda9-455b-9930-f580a0dca49d'></a>\n\n<::logo: Medibird Diagnostics\nMEDIBIRD DIAGNOSTICS NEW DELHI\nA circular blue stamp with text around the perimeter and a diagonal line through the center, with the word \"Sign\" on a paperclip icon in the middle::>\n\n<a id='f1b61596-642f-44e1-8d33-2df2f9695269'></a>\n\n<::scan_code: Code 128\n330247125\nThis is a black and white barcode with the number 330247125 printed below it.::>\n\n<a id='53fc7eb5-4e61-474e-904d-1dcf1bce21f8'></a>\n\nPage 1 of 3\n\n<a id='37070f47-0f36-4e7f-b594-f5b7ee654775'></a>\n\nHaridwar Zonal Lab: Purvi Nath Nagar, Opp. Saini Ashram, Arya Nagar, Jwalapur, Haridwar (Uttarakhand)\nE-mail: info@medibird.com | Web: medibird.com\n\n<a id='3a43c716-433d-4196-97c4-36729896e1b5'></a>\n\nSawaal Zindagi Ka Hai!\n\n<a id='5d11a0c1-98d7-4900-af02-afb35208758e'></a>\n\n<::logo: MedibirD\nMedibirD\nDIAGNOSTICS\nWhite text on a blue rectangular background::>\n\n<a id='51bdcbb4-2990-41bf-8db9-34ff9d352284'></a>\n\n<::logo: Prompt Home Sample Collection\n24/7 PROMPT HOME SAMPLE COLLECTION\nBlue house-shaped icon with a blood sample tube::>\n<::logo: Priority Helpline\n24/7 7076-90-90-90 PRIORITY HELPLINE\nBlue circular icon with a headset symbol::>\n\n<a id='6910ffed-28f9-493c-9d19-3454c29075d6'></a>\n\n<::logo: Unidentifiable Brand\nON-TIME EVERY TIME GUARANTEED\nA blue stopwatch with a thumbs-up icon in the center and text around the bezel.:>\n\n<a id='bd274cd4-5856-445d-b9fe-401dd0dfdfab'></a>\n\nPatient Name : Mr. RAJA\nAge/Gender : 26 Yrs. / Male\nMobile No : 7618228202\nRef Doctor : MEDIBIRD DIAGNOSTICS\nClient Name : MEDIBIRD HOME COLLECTION\n\n<a id='298a5bab-d0f1-4769-b624-7e383d7d49e4'></a>\n\nCollected : 03/11/2023 10:29:00\nReceived : 03/11/2023 12:24:19\nReported : 03/11/2023 15:27:06\nVisit Id : 5681 151022\nBarcode no : 330247125\n\n<a id='668474ab-d804-447f-94d2-659388536c2c'></a>\n\n<table id=\"1-1\">\n<tr><td id=\"1-2\" colspan=\"5\">Department of Haematology</td></tr>\n<tr><td id=\"1-3\" colspan=\"3\">Complete Blood Count (EDTA Whole Blood)</td><td id=\"1-4\" colspan=\"2\"></td></tr>\n<tr><td id=\"1-5\">Test</td><td id=\"1-6\"></td><td id=\"1-7\">Result</td><td id=\"1-8\">Unit</td><td id=\"1-9\">Biological Ref. Range</td></tr>\n<tr><td id=\"1-a\" colspan=\"5\">ABSOLUTE COUNTS</td></tr>\n<tr><td id=\"1-b\">Absolute neutrophil count\nMethod-Derived</td><td id=\"1-c\">:</td><td id=\"1-d\">1907 [L]</td><td id=\"1-e\">cells/cumm</td><td id=\"1-f\">2000-8800 cells/cumm</td></tr>\n<tr><td id=\"1-g\">Absolute lymphocyte countMethod-Derived</td><td id=\"1-h\">:</td><td id=\"1-i\">894 [L]</td><td id=\"1-j\">cells/cumm</td><td id=\"1-k\">1000-4000 cells/cumm</td></tr>\n<tr><td id=\"1-l\">Absolute monocyte countMethod-Derived</td><td id=\"1-m\">:</td><td id=\"1-n\">119</td><td id=\"1-o\">cells/cumm</td><td id=\"1-p\">100-1000 cells/cumm</td></tr>\n<tr><td id=\"1-q\">Absolute eosinophil countMethod-Derived</td><td id=\"1-r\">:</td><td id=\"1-s\">60</td><td id=\"1-t\">cells/cumm</td><td id=\"1-u\">20-500 cells/cumm</td></tr>\n<tr><td id=\"1-v\">Absolute basophils countMethod-Derived</td><td id=\"1-w\">:</td><td id=\"1-x\">0</td><td id=\"1-y\">cells/cumm</td><td id=\"1-z\">&lt;200</td></tr>\n</table>\n\n<a id='a865b729-6e69-4279-a91f-84572b5e8fa1'></a>\n\n**ESR** *(EDTA Whole Blood)*\n<table id=\"1-A\">\n<tr><td id=\"1-B\">Test</td><td id=\"1-C\">Result</td><td id=\"1-D\">Unit</td><td id=\"1-E\">Biological Ref. Range</td></tr>\n<tr><td id=\"1-F\" colspan=\"4\">ESR</td></tr>\n<tr><td id=\"1-G\">Erythrocyte sedimentation rate (ESR)</td><td id=\"1-H\">: 10</td><td id=\"1-I\">mm 1st hour</td><td id=\"1-J\">0-20 mm 1st hour</td></tr>\n<tr><td id=\"1-K\">Method-Westergreen Method</td><td id=\"1-L\"></td><td id=\"1-M\"></td><td id=\"1-N\"></td></tr>\n</table>\n\n<a id='e328a581-9b1a-47d3-8c87-996e129b3d5a'></a>\n\nMP (MalariaI Parasite) (EDTA Whole Blood)\n<table id=\"1-O\">\n<tr><td id=\"1-P\">Test</td><td id=\"1-Q\">Result</td><td id=\"1-R\">Unit</td><td id=\"1-S\">Biological Ref. Range</td></tr>\n<tr><td id=\"1-T\">MP</td><td id=\"1-U\"></td><td id=\"1-V\"></td><td id=\"1-W\"></td></tr>\n<tr><td id=\"1-X\">P/S Malaria parasite Method-Microscopy</td><td id=\"1-Y\" colspan=\"2\">: NO PARASITES ARE SEEN</td><td id=\"1-Z\"></td></tr>\n</table>\n\n<a id='d869a508-b216-4ef4-b6e0-10510e83034f'></a>\n\n<::logo: Medibird Diagnostics\nMEDIBIRD DIAGNOSTICS NEW DELHI\nCircular blue stamp with a paperclip graphic in the center.::>\n\n<a id='3289b69e-2d5e-450e-812d-587988705cea'></a>\n\n<::scan_code: Code 128\n330247125\nThis is a black and white barcode with the number 330247125 printed below it. The barcode appears clear and free of damage.::>\n\n<a id='683e394b-c10b-4099-b3d2-48207ce3c48d'></a>\n\n<::attestation: Signature\nsigned\nSignature: legible\nDr. Pankaj Pandey\nMBBS, MD (Pathology)\nA purple handwritten signature is positioned above the printed name and qualifications in the center of the image.\n::>\n\n<a id='c9c55f96-3df8-4411-8f14-a3e02ecf2d40'></a>\n\nPage 2 of 3\n\n<a id='d3978f88-bd51-4c66-94da-72825b6c8d25'></a>\n\nHaridwar Zonal Lab: Purvi Nath Nagar, Opp. Saini Ashram, Arya Nagar, Jwalapur, Haridwar (Uttarakhand)\nE-mail: info@medibird.com | Web: medibird.com\n\n<a id='615b662c-c539-40fc-ab2d-0b279951735a'></a>\n\nSawaal Zindagi Ka Hai!\n\n<a id='0b20c636-d873-4101-88b4-776dd6ccb8c1'></a>\n\n<::logo: MedibirD\nMedibirD\nDIAGNOSTICS\nWhite text on a blue rectangular background::>\n\n<a id='9026f58a-3860-4bc9-940b-defa68d80f1a'></a>\n\n<::logo: Prompt Home Sample Collection\n24/7 PROMPT HOME SAMPLE COLLECTION\nBlue house-shaped icon with a blood sample tube::>\n<::logo: Priority Helpline\n24/7 7076-90-90-90 PRIORITY HELPLINE\nBlue circular icon with a headset symbol::>\n\n<a id='89e0bfec-e447-48d7-bbbd-e789ee76ea91'></a>\n\n<::logo: ON-TIME EVERY TIME GUARANTEED\nON-TIME EVERY TIME GUARANTEED\nThis logo features a blue stopwatch with a thumbs-up icon in the center, encircled by the text \"ON-TIME EVERY TIME GUARANTEED\".::>\n\n<a id='57859478-b7c8-486f-8969-6ed1d1bdc9df'></a>\n\nPatient Name : Mr. RAJA\nAge/Gender : 26 Yrs. / Male\nMobile No : 7618228202\nRef Doctor : MEDIBIRD DIAGNOSTICS\nClient Name : MEDIBIRD HOME COLLECTION\n\n<a id='a1517b58-9d63-4903-97c2-cab8aa7aed8b'></a>\n\nCollected: 03/11/2023 10:29:00\nReceived: 03/11/2023 12:24:19\nReported: 03/11/2023 20:12:04\nVisit Id: 5681 151022\nBarcode no: 330247125\n\n<a id='a5f4ddf7-ff22-4ef7-8c35-d340398889db'></a>\n\n<table id=\"2-1\">\n<tr><td id=\"2-2\" colspan=\"4\">Department of Serology</td></tr>\n<tr><td id=\"2-3\" colspan=\"4\">C-Reactive Protein, quantitative ( CRP) (Serum (SST))</td></tr>\n<tr><td id=\"2-4\">Test</td><td id=\"2-5\">Result</td><td id=\"2-6\">Unit</td><td id=\"2-7\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-8\">CRP (C-Reactive Protein, quantitative) :</td><td id=\"2-9\">10.80 [H]</td><td id=\"2-a\">mg/L</td><td id=\"2-b\">0-6 mg/L</td></tr>\n<tr><td id=\"2-c\" colspan=\"4\">Dengue IgM antibodies _(Serum Sample )_</td></tr>\n<tr><td id=\"2-d\">Test</td><td id=\"2-e\">Result</td><td id=\"2-f\">Unit</td><td id=\"2-g\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-h\">Dengue IgM antibody\nMethod-Immunochromatography</td><td id=\"2-i\">Not- Detected</td><td id=\"2-j\"></td><td id=\"2-k\">Not- Detected</td></tr>\n<tr><td id=\"2-l\" colspan=\"4\">Dengue NS-1 AG (_Serum Sample_ )</td></tr>\n<tr><td id=\"2-m\">Test</td><td id=\"2-n\">Result</td><td id=\"2-o\">Unit</td><td id=\"2-p\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-q\">Dengue NS-1\nMethod-Immunochromatography</td><td id=\"2-r\">Not Detected</td><td id=\"2-s\"></td><td id=\"2-t\">Not Detected</td></tr>\n<tr><td id=\"2-u\">Typhidot IgG &amp; IgM (Serum (SST))</td><td id=\"2-v\" colspan=\"2\"></td><td id=\"2-w\"></td></tr>\n<tr><td id=\"2-x\">Test</td><td id=\"2-y\">Result</td><td id=\"2-z\">Unit</td><td id=\"2-A\">Biological Ref. Range</td></tr>\n<tr><td id=\"2-B\">Typhidot IgG</td><td id=\"2-C\">Negative</td><td id=\"2-D\"></td><td id=\"2-E\">Negative</td></tr>\n<tr><td id=\"2-F\">METHOD : Immunochromatography</td><td id=\"2-G\"></td><td id=\"2-H\"></td><td id=\"2-I\"></td></tr>\n<tr><td id=\"2-J\">Typhidot IgM</td><td id=\"2-K\">Negative</td><td id=\"2-L\"></td><td id=\"2-M\">Negative</td></tr>\n<tr><td id=\"2-N\">METHOD : Immunochromatography</td><td id=\"2-O\"></td><td id=\"2-P\"></td><td id=\"2-Q\"></td></tr>\n<tr><td id=\"2-R\">Note - Please correlate Clinically.</td><td id=\"2-S\" colspan=\"2\">End Of Report</td><td id=\"2-T\"></td></tr>\n</table>\n------------------------------------ End Of Report ------------------------------------\n\n<a id='72139f8d-9536-4a9a-b13f-92424c2e38a2'></a>\n\n<::attestation: Signature\nsigned\nSignature: legible\nDr. Pankaj Pandey\nMBBS, MD (Pathology)\nA purple handwritten signature is positioned above the printed name and qualifications \"Dr. Pankaj Pandey MBBS, MD (Pathology)\" in the center of the image.::>\n\n<a id='68d2b0c4-cf7d-4aba-bbca-6ddbadca607d'></a>\n\n<::logo: Medibird Diagnostics\nMEDIBIRD DIAGNOSTICS NEW DELHI\nCircular blue stamp with a paperclip symbol in the center.::>\n\n<a id='ebf47d6f-d328-47e2-858d-bed4eb3f1ade'></a>\n\n<::scan_code: Code 128 Barcode\n330247125\nThis is a clear, high-quality barcode with no visible defects or obstructions.::>\n\n<a id='7de4b87d-c470-4f3d-9fae-6e883f6b2886'></a>\n\nPage 3 of 3\n\n<a id='286765ca-ea42-4cf8-9192-a9672807a840'></a>\n\nHaridwar Zonal Lab: Purvi Nath Nagar, Opp. Saini Ashram, Arya Nagar, Jwalapur, Haridwar (Uttarakhand)\nE-mail: info@medibird.com | Web: medibird.com\n\n<a id='c040db4c-44d4-4a61-b4d7-84e4b5014020'></a>\n\nSawaal Zindagi Ka Hai!",
+      "chunks": [
+        "c2f89568-55eb-41b0-abbf-2940324644b0",
+        "cfb42ae7-842d-485a-8080-9682e9f7ca1a",
+        "d67e2ebc-eead-4ed4-b553-a9d0fcb2766a",
+        "4bf38fa4-e7e3-4006-91bf-c4bfb69c28e3",
+        "abf0c218-1730-4fb4-a0c5-fa68690af8bd",
+        "388a9dec-f216-4fb5-9225-923cc796f75a",
+        "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6",
+        "bc38fa09-8c4b-4a79-b72e-c51d00fa461a",
+        "5456dd36-eda9-455b-9930-f580a0dca49d",
+        "f1b61596-642f-44e1-8d33-2df2f9695269",
+        "53fc7eb5-4e61-474e-904d-1dcf1bce21f8",
+        "37070f47-0f36-4e7f-b594-f5b7ee654775",
+        "3a43c716-433d-4196-97c4-36729896e1b5",
+        "5d11a0c1-98d7-4900-af02-afb35208758e",
+        "51bdcbb4-2990-41bf-8db9-34ff9d352284",
+        "6910ffed-28f9-493c-9d19-3454c29075d6",
+        "bd274cd4-5856-445d-b9fe-401dd0dfdfab",
+        "298a5bab-d0f1-4769-b624-7e383d7d49e4",
+        "668474ab-d804-447f-94d2-659388536c2c",
+        "a865b729-6e69-4279-a91f-84572b5e8fa1",
+        "e328a581-9b1a-47d3-8c87-996e129b3d5a",
+        "d869a508-b216-4ef4-b6e0-10510e83034f",
+        "3289b69e-2d5e-450e-812d-587988705cea",
+        "683e394b-c10b-4099-b3d2-48207ce3c48d",
+        "c9c55f96-3df8-4411-8f14-a3e02ecf2d40",
+        "d3978f88-bd51-4c66-94da-72825b6c8d25",
+        "615b662c-c539-40fc-ab2d-0b279951735a",
+        "0b20c636-d873-4101-88b4-776dd6ccb8c1",
+        "9026f58a-3860-4bc9-940b-defa68d80f1a",
+        "89e0bfec-e447-48d7-bbbd-e789ee76ea91",
+        "57859478-b7c8-486f-8969-6ed1d1bdc9df",
+        "a1517b58-9d63-4903-97c2-cab8aa7aed8b",
+        "a5f4ddf7-ff22-4ef7-8c35-d340398889db",
+        "72139f8d-9536-4a9a-b13f-92424c2e38a2",
+        "68d2b0c4-cf7d-4aba-bbca-6ddbadca607d",
+        "ebf47d6f-d328-47e2-858d-bed4eb3f1ade",
+        "7de4b87d-c470-4f3d-9fae-6e883f6b2886",
+        "286765ca-ea42-4cf8-9192-a9672807a840",
+        "c040db4c-44d4-4a61-b4d7-84e4b5014020"
+      ]
+    }
+  ],
+  "grounding": {
+    "c2f89568-55eb-41b0-abbf-2940324644b0": {
+      "box": {
+        "left": 0.05196516215801239,
+        "top": 0.015558529645204544,
+        "right": 0.3387857675552368,
+        "bottom": 0.08983965218067169
+      },
+      "page": 0,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "cfb42ae7-842d-485a-8080-9682e9f7ca1a": {
+      "box": {
+        "left": 0.5410207509994507,
+        "top": 0.0013770610094070435,
+        "right": 0.6762896776199341,
+        "bottom": 0.10516293346881866
+      },
+      "page": 0,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "d67e2ebc-eead-4ed4-b553-a9d0fcb2766a": {
+      "box": {
+        "left": 0.6843741536140442,
+        "top": 0.022463392466306686,
+        "right": 0.8100267052650452,
+        "bottom": 0.10630369186401367
+      },
+      "page": 0,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "4bf38fa4-e7e3-4006-91bf-c4bfb69c28e3": {
+      "box": {
+        "left": 0.8173286318778992,
+        "top": 0.018022462725639343,
+        "right": 0.9334532618522644,
+        "bottom": 0.10687081515789032
+      },
+      "page": 0,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "abf0c218-1730-4fb4-a0c5-fa68690af8bd": {
+      "box": {
+        "left": 0.05297479033470154,
+        "top": 0.1283361315727234,
+        "right": 0.4609580338001251,
+        "bottom": 0.2296803891658783
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.978,
+      "low_confidence_spans": []
+    },
+    "388a9dec-f216-4fb5-9225-923cc796f75a": {
+      "box": {
+        "left": 0.5063542127609253,
+        "top": 0.12769418954849243,
+        "right": 0.7974890470504761,
+        "bottom": 0.22971099615097046
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.998,
+      "low_confidence_spans": []
+    },
+    "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6": {
+      "box": {
+        "left": 0.05132460594177246,
+        "top": 0.23402467370033264,
+        "right": 0.9516834020614624,
+        "bottom": 0.7975133657455444
+      },
+      "page": 0,
+      "type": "chunkTable",
+      "confidence": 0.605,
+      "low_confidence_spans": []
+    },
+    "0-1": {
+      "box": {
+        "left": 0.059314823460823396,
+        "top": 0.23600226091664195,
+        "right": 0.9464560002533418,
+        "bottom": 0.7957388207290048
+      },
+      "page": 0,
+      "type": "table",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "0-2": {
+      "box": {
+        "left": 0.05931958725521983,
+        "top": 0.23600226091664195,
+        "right": 0.946456000253342,
+        "bottom": 0.261913854011716
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.989,
+      "position": {
+        "row": 0,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 4,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-3": {
+      "box": {
+        "left": 0.059319301787107745,
+        "top": 0.26183518383350796,
+        "right": 0.9464536151243202,
+        "bottom": 0.2938846935785999
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.978,
+      "position": {
+        "row": 1,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 4,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-4": {
+      "box": {
+        "left": 0.05931911849428219,
+        "top": 0.2938772662916751,
+        "right": 0.3488826148283791,
+        "bottom": 0.314412469786282
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 2,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-5": {
+      "box": {
+        "left": 0.34885539874113797,
+        "top": 0.2938750359446428,
+        "right": 0.43583585662918256,
+        "bottom": 0.3143985976495306
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 2,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-6": {
+      "box": {
+        "left": 0.43583435015351935,
+        "top": 0.2938697897547914,
+        "right": 0.6403943144142876,
+        "bottom": 0.31439443035171405
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 2,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-7": {
+      "box": {
+        "left": 0.64036600735566,
+        "top": 0.29386193869624166,
+        "right": 0.94645065812473,
+        "bottom": 0.31438462956337876
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.983,
+      "position": {
+        "row": 2,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-8": {
+      "box": {
+        "left": 0.059318886571797645,
+        "top": 0.3143985976495306,
+        "right": 0.34885539874113797,
+        "bottom": 0.34038649711666064
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.826,
+      "position": {
+        "row": 3,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-9": {
+      "box": {
+        "left": 0.34882103428811617,
+        "top": 0.31439443035171405,
+        "right": 0.43583435015351935,
+        "bottom": 0.3403099022813463
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.966,
+      "position": {
+        "row": 3,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-a": {
+      "box": {
+        "left": 0.43583244920330444,
+        "top": 0.31438462956337876,
+        "right": 0.6404299805110552,
+        "bottom": 0.3402868812949789
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.997,
+      "position": {
+        "row": 3,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-b": {
+      "box": {
+        "left": 0.6403943144142876,
+        "top": 0.3143699660152277,
+        "right": 0.9464487646382171,
+        "bottom": 0.34023275004123915
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 3,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-c": {
+      "box": {
+        "left": 0.05931875353098674,
+        "top": 0.3403099022813463,
+        "right": 0.34882103428811617,
+        "bottom": 0.3552863273988387
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.966,
+      "position": {
+        "row": 4,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-d": {
+      "box": {
+        "left": 0.348801309932641,
+        "top": 0.3402868812949789,
+        "right": 0.43583244920330444,
+        "bottom": 0.3551823573458354
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.97,
+      "position": {
+        "row": 4,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-e": {
+      "box": {
+        "left": 0.4358313579145966,
+        "top": 0.34023275004123915,
+        "right": 0.640450463941625,
+        "bottom": 0.35515109978470966
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.991,
+      "position": {
+        "row": 4,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-f": {
+      "box": {
+        "left": 0.6404299805110552,
+        "top": 0.3401517859577909,
+        "right": 0.9464463842274844,
+        "bottom": 0.3550776091413923
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 4,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-g": {
+      "box": {
+        "left": 0.05931865829880735,
+        "top": 0.3551823573458354,
+        "right": 0.348801309932641,
+        "bottom": 0.3659518014047452
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.981,
+      "position": {
+        "row": 5,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-h": {
+      "box": {
+        "left": 0.3487871750589251,
+        "top": 0.35515109978470966,
+        "right": 0.4358313579145966,
+        "bottom": 0.36584026069011893
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.966,
+      "position": {
+        "row": 5,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-i": {
+      "box": {
+        "left": 0.4358305756091989,
+        "top": 0.3550776091413923,
+        "right": 0.6404651595240319,
+        "bottom": 0.36580672031339834
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.973,
+      "position": {
+        "row": 5,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-j": {
+      "box": {
+        "left": 0.640450463941625,
+        "top": 0.354967708668557,
+        "right": 0.9464450162875362,
+        "bottom": 0.36572786860274403
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.966,
+      "position": {
+        "row": 5,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-k": {
+      "box": {
+        "left": 0.05931843131244053,
+        "top": 0.36584026069011893,
+        "right": 0.3487871750589251,
+        "bottom": 0.39137301102507055
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.993,
+      "position": {
+        "row": 6,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-l": {
+      "box": {
+        "left": 0.34875340786255377,
+        "top": 0.36580672031339834,
+        "right": 0.4358305756091989,
+        "bottom": 0.3913012249948009
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.978,
+      "position": {
+        "row": 6,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-m": {
+      "box": {
+        "left": 0.435828705460624,
+        "top": 0.36572786860274403,
+        "right": 0.6405003466481992,
+        "bottom": 0.3912796284689642
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.987,
+      "position": {
+        "row": 6,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-n": {
+      "box": {
+        "left": 0.6404651595240319,
+        "top": 0.36560996596287176,
+        "right": 0.9464440336981169,
+        "bottom": 0.39122886554872305
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.999,
+      "position": {
+        "row": 6,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-o": {
+      "box": {
+        "left": 0.05931816025301563,
+        "top": 0.3913012249948009,
+        "right": 0.34875340786255377,
+        "bottom": 0.42179853209394086
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.969,
+      "position": {
+        "row": 7,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-p": {
+      "box": {
+        "left": 0.34871296129716506,
+        "top": 0.3912796284689642,
+        "right": 0.435828705460624,
+        "bottom": 0.42181911408667594
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.963,
+      "position": {
+        "row": 7,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-q": {
+      "box": {
+        "left": 0.4358264633383207,
+        "top": 0.39122886554872305,
+        "right": 0.6405426228302175,
+        "bottom": 0.42186748163485965
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.982,
+      "position": {
+        "row": 7,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-r": {
+      "box": {
+        "left": 0.6405003466481992,
+        "top": 0.3911529855920445,
+        "right": 0.9464416753355882,
+        "bottom": 0.4219397546284168
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.968,
+      "position": {
+        "row": 7,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-s": {
+      "box": {
+        "left": 0.059317873638199715,
+        "top": 0.42173015782872236,
+        "right": 0.34871296129716506,
+        "bottom": 0.4539157141256081
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.961,
+      "position": {
+        "row": 8,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-t": {
+      "box": {
+        "left": 0.34867036639857535,
+        "top": 0.42179853209394086,
+        "right": 0.4358264633383207,
+        "bottom": 0.4539417055905338
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.969,
+      "position": {
+        "row": 8,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-u": {
+      "box": {
+        "left": 0.4358241049888792,
+        "top": 0.42181911408667594,
+        "right": 0.6405869641719557,
+        "bottom": 0.4540027710910922
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.979,
+      "position": {
+        "row": 8,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-v": {
+      "box": {
+        "left": 0.6405426228302175,
+        "top": 0.42186748163485965,
+        "right": 0.9464388328227011,
+        "bottom": 0.4540939830239643
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.991,
+      "position": {
+        "row": 8,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-w": {
+      "box": {
+        "left": 0.05931770344792598,
+        "top": 0.4538294218415546,
+        "right": 0.34867036639857535,
+        "bottom": 0.4730210692877591
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.977,
+      "position": {
+        "row": 9,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-x": {
+      "box": {
+        "left": 0.3486450282270991,
+        "top": 0.4539157141256081,
+        "right": 0.4358241049888792,
+        "bottom": 0.4730606267102796
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.974,
+      "position": {
+        "row": 9,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-y": {
+      "box": {
+        "left": 0.43582270133198747,
+        "top": 0.4539417055905338,
+        "right": 0.6406133890564257,
+        "bottom": 0.4731535517847174
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.968,
+      "position": {
+        "row": 9,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-z": {
+      "box": {
+        "left": 0.6405869641719557,
+        "top": 0.4540027710910922,
+        "right": 0.9464358640536015,
+        "bottom": 0.4732923198696043
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.987,
+      "position": {
+        "row": 9,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-A": {
+      "box": {
+        "left": 0.05931758584554714,
+        "top": 0.4728897851776722,
+        "right": 0.3486450282270991,
+        "bottom": 0.48616097937818753
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.964,
+      "position": {
+        "row": 10,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-B": {
+      "box": {
+        "left": 0.34862760163166406,
+        "top": 0.4730210692877591,
+        "right": 0.43582270133198747,
+        "bottom": 0.48619123327166713
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.991,
+      "position": {
+        "row": 10,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-C": {
+      "box": {
+        "left": 0.435821737320144,
+        "top": 0.4730606267102796,
+        "right": 0.6406314769385207,
+        "bottom": 0.4862622964457797
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.995,
+      "position": {
+        "row": 10,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-D": {
+      "box": {
+        "left": 0.6406133890564257,
+        "top": 0.4731535517847174,
+        "right": 0.946434091489555,
+        "bottom": 0.486368400865851
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.985,
+      "position": {
+        "row": 10,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-E": {
+      "box": {
+        "left": 0.059317353580807704,
+        "top": 0.4860605970034889,
+        "right": 0.34862760163166406,
+        "bottom": 0.5121479003588556
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.605,
+      "position": {
+        "row": 11,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-F": {
+      "box": {
+        "left": 0.34859313689366994,
+        "top": 0.48616097937818753,
+        "right": 0.435821737320144,
+        "bottom": 0.5121704989940526
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.997,
+      "position": {
+        "row": 11,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-G": {
+      "box": {
+        "left": 0.4358198299962347,
+        "top": 0.48619123327166713,
+        "right": 0.6406672991686947,
+        "bottom": 0.5122235707437912
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.989,
+      "position": {
+        "row": 11,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-H": {
+      "box": {
+        "left": 0.6406314769385207,
+        "top": 0.4862622964457797,
+        "right": 0.9464328841875254,
+        "bottom": 0.5123027876733056
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.987,
+      "position": {
+        "row": 11,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-I": {
+      "box": {
+        "left": 0.059317126232992734,
+        "top": 0.5120729549761304,
+        "right": 0.34859313689366994,
+        "bottom": 0.5378340196692578
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 12,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-J": {
+      "box": {
+        "left": 0.34855907108907624,
+        "top": 0.5121479003588556,
+        "right": 0.4358198299962347,
+        "bottom": 0.537924335457129
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.998,
+      "position": {
+        "row": 12,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-K": {
+      "box": {
+        "left": 0.43581793922270123,
+        "top": 0.5121704989940526,
+        "right": 0.6407030545503943,
+        "bottom": 0.5381363982652967
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.973,
+      "position": {
+        "row": 12,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-L": {
+      "box": {
+        "left": 0.6406672991686947,
+        "top": 0.5122235707437912,
+        "right": 0.9464304896904402,
+        "bottom": 0.5384528336799421
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.979,
+      "position": {
+        "row": 12,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-M": {
+      "box": {
+        "left": 0.059316984725253194,
+        "top": 0.537534644778271,
+        "right": 0.34855907108907624,
+        "bottom": 0.5536680396577198
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.966,
+      "position": {
+        "row": 13,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-N": {
+      "box": {
+        "left": 0.34853807147351185,
+        "top": 0.5378340196692578,
+        "right": 0.43581793922270123,
+        "bottom": 0.5537541398343788
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.999,
+      "position": {
+        "row": 13,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-O": {
+      "box": {
+        "left": 0.43581677704341987,
+        "top": 0.537924335457129,
+        "right": 0.6407248833510972,
+        "bottom": 0.553956281055846
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.994,
+      "position": {
+        "row": 13,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-P": {
+      "box": {
+        "left": 0.6407030545503943,
+        "top": 0.5381363982652967,
+        "right": 0.9464280752817475,
+        "bottom": 0.5542578548820829
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.975,
+      "position": {
+        "row": 13,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-Q": {
+      "box": {
+        "left": 0.059316886849201646,
+        "top": 0.553382723938382,
+        "right": 0.34853807147351185,
+        "bottom": 0.5644654757892087
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.994,
+      "position": {
+        "row": 14,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-R": {
+      "box": {
+        "left": 0.34852375154667037,
+        "top": 0.5536680396577198,
+        "right": 0.43581677704341987,
+        "bottom": 0.5645020515994705
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.971,
+      "position": {
+        "row": 14,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-S": {
+      "box": {
+        "left": 0.4358159879622616,
+        "top": 0.5537541398343788,
+        "right": 0.6407395532339836,
+        "bottom": 0.5645879154259612
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.998,
+      "position": {
+        "row": 14,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-T": {
+      "box": {
+        "left": 0.6407248833510972,
+        "top": 0.553956281055846,
+        "right": 0.9464266160192835,
+        "bottom": 0.5647159991725783
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.978,
+      "position": {
+        "row": 14,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-U": {
+      "box": {
+        "left": 0.059316661653731347,
+        "top": 0.5643442969095745,
+        "right": 0.34852375154667037,
+        "bottom": 0.5899368506845473
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.821,
+      "position": {
+        "row": 15,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-V": {
+      "box": {
+        "left": 0.3484899705434198,
+        "top": 0.5644654757892087,
+        "right": 0.4358159879622616,
+        "bottom": 0.5900491609219392
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.976,
+      "position": {
+        "row": 15,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-W": {
+      "box": {
+        "left": 0.4358141123660478,
+        "top": 0.5645020515994705,
+        "right": 0.6407750492407993,
+        "bottom": 0.5903127674229134
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.99,
+      "position": {
+        "row": 15,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-X": {
+      "box": {
+        "left": 0.6407395532339836,
+        "top": 0.5645879154259612,
+        "right": 0.9464256504288413,
+        "bottom": 0.5907058708804451
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.993,
+      "position": {
+        "row": 15,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-Y": {
+      "box": {
+        "left": 0.05931643344731767,
+        "top": 0.5895649360880693,
+        "right": 0.3484899705434198,
+        "bottom": 0.6153196893649227
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.998,
+      "position": {
+        "row": 16,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-Z": {
+      "box": {
+        "left": 0.34845630695990737,
+        "top": 0.5899368506845473,
+        "right": 0.4358141123660478,
+        "bottom": 0.6153791790496844
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.977,
+      "position": {
+        "row": 16,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-10": {
+      "box": {
+        "left": 0.4358122527080529,
+        "top": 0.5900491609219392,
+        "right": 0.640809829339954,
+        "bottom": 0.6155187830698383
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.965,
+      "position": {
+        "row": 16,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-11": {
+      "box": {
+        "left": 0.6407750492407993,
+        "top": 0.5903127674229134,
+        "right": 0.9464232508088884,
+        "bottom": 0.6157269052361696
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.965,
+      "position": {
+        "row": 16,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-12": {
+      "box": {
+        "left": 0.05931619935007133,
+        "top": 0.6151227841653961,
+        "right": 0.34845630695990737,
+        "bottom": 0.6414725980623559
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.961,
+      "position": {
+        "row": 17,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-13": {
+      "box": {
+        "left": 0.3484216220833607,
+        "top": 0.6153196893649227,
+        "right": 0.4358122527080529,
+        "bottom": 0.6415125661923933
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.965,
+      "position": {
+        "row": 17,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-14": {
+      "box": {
+        "left": 0.43581033406898656,
+        "top": 0.6153791790496844,
+        "right": 0.6408458258208893,
+        "bottom": 0.6416063412922938
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.982,
+      "position": {
+        "row": 17,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-15": {
+      "box": {
+        "left": 0.640809829339954,
+        "top": 0.6155187830698383,
+        "right": 0.94642094064076,
+        "bottom": 0.6417460981285177
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.974,
+      "position": {
+        "row": 17,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-16": {
+      "box": {
+        "left": 0.05931600804270839,
+        "top": 0.6413403727111889,
+        "right": 0.6408753208146291,
+        "bottom": 0.6629821076579848
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.988,
+      "position": {
+        "row": 18,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 3,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-17": {
+      "box": {
+        "left": 0.6408458258208893,
+        "top": 0.6416063412922938,
+        "right": 0.9464185383136101,
+        "bottom": 0.6630957874413661
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": null,
+      "position": {
+        "row": 18,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-18": {
+      "box": {
+        "left": 0.05931573779944707,
+        "top": 0.6627657324958776,
+        "right": 0.3483932397626394,
+        "bottom": 0.6931737909027216
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.967,
+      "position": {
+        "row": 19,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-19": {
+      "box": {
+        "left": 0.34835305420390505,
+        "top": 0.6628732866722122,
+        "right": 0.4358087634377436,
+        "bottom": 0.6932168516082464
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.984,
+      "position": {
+        "row": 19,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1a": {
+      "box": {
+        "left": 0.4358065380871891,
+        "top": 0.6629058105226442,
+        "right": 0.6409171790742402,
+        "bottom": 0.6933178448279487
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.99,
+      "position": {
+        "row": 19,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1b": {
+      "box": {
+        "left": 0.6408753208146291,
+        "top": 0.662982107657985,
+        "right": 0.9464165671172518,
+        "bottom": 0.6934682664904015
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.979,
+      "position": {
+        "row": 19,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1c": {
+      "box": {
+        "left": 0.05931550904302643,
+        "top": 0.6930314735219301,
+        "right": 0.34835305420390505,
+        "bottom": 0.7187711831790375
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.988,
+      "position": {
+        "row": 20,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1d": {
+      "box": {
+        "left": 0.34831910607212013,
+        "top": 0.6931737909027216,
+        "right": 0.4358065380871891,
+        "bottom": 0.7188075887827641
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 20,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1e": {
+      "box": {
+        "left": 0.4358046592879423,
+        "top": 0.6932168516082464,
+        "right": 0.6409524684657586,
+        "bottom": 0.718892957504476
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.99,
+      "position": {
+        "row": 20,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1f": {
+      "box": {
+        "left": 0.6409171790742402,
+        "top": 0.6933178448279487,
+        "right": 0.9464137628553623,
+        "bottom": 0.7190200689707862
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.996,
+      "position": {
+        "row": 20,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1g": {
+      "box": {
+        "left": 0.059315277690117,
+        "top": 0.7186509193178372,
+        "right": 0.34831910607212013,
+        "bottom": 0.744580719502477
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.973,
+      "position": {
+        "row": 21,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1h": {
+      "box": {
+        "left": 0.34828487658768836,
+        "top": 0.7187711831790375,
+        "right": 0.4358046592879423,
+        "bottom": 0.7445866441167883
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 21,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1i": {
+      "box": {
+        "left": 0.43580276666291107,
+        "top": 0.7188075887827641,
+        "right": 0.6409879406357316,
+        "bottom": 0.7446005343398859
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.99,
+      "position": {
+        "row": 21,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1j": {
+      "box": {
+        "left": 0.6409524684657586,
+        "top": 0.718892957504476,
+        "right": 0.9464114036819212,
+        "bottom": 0.7446212101378791
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.976,
+      "position": {
+        "row": 21,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1k": {
+      "box": {
+        "left": 0.059315049119931,
+        "top": 0.7445611574058625,
+        "right": 0.34828487658768836,
+        "bottom": 0.7701597459586341
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.986,
+      "position": {
+        "row": 22,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1l": {
+      "box": {
+        "left": 0.3482511366488638,
+        "top": 0.744580719502477,
+        "right": 0.43580276666291107,
+        "bottom": 0.7700211312148214
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 22,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1m": {
+      "box": {
+        "left": 0.4358009024187165,
+        "top": 0.7445866441167883,
+        "right": 0.6410228230169416,
+        "bottom": 0.769979129924997
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.99,
+      "position": {
+        "row": 22,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1n": {
+      "box": {
+        "left": 0.6409879406357316,
+        "top": 0.7446005343398859,
+        "right": 0.9464090399530867,
+        "bottom": 0.7698806763735845
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.999,
+      "position": {
+        "row": 22,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1o": {
+      "box": {
+        "left": 0.059314918616229735,
+        "top": 0.7700211312148214,
+        "right": 0.3482511366488638,
+        "bottom": 0.7850572611795862
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 23,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1p": {
+      "box": {
+        "left": 0.348231195222172,
+        "top": 0.769979129924997,
+        "right": 0.4358009024187165,
+        "bottom": 0.7851426810902248
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 23,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1q": {
+      "box": {
+        "left": 0.43579978915385376,
+        "top": 0.7698806763735845,
+        "right": 0.641044158292931,
+        "bottom": 0.7853428893485029
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.99,
+      "position": {
+        "row": 23,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1r": {
+      "box": {
+        "left": 0.6410228230169416,
+        "top": 0.769734170926007,
+        "right": 0.9464067212974788,
+        "bottom": 0.7856407577533957
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.999,
+      "position": {
+        "row": 23,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1s": {
+      "box": {
+        "left": 0.059314823460823396,
+        "top": 0.7847754340835731,
+        "right": 0.348231195222172,
+        "bottom": 0.795532132702052
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.985,
+      "position": {
+        "row": 24,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1t": {
+      "box": {
+        "left": 0.3482173030914801,
+        "top": 0.7850572611795862,
+        "right": 0.43579978915385376,
+        "bottom": 0.7955623942968464
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.976,
+      "position": {
+        "row": 24,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1u": {
+      "box": {
+        "left": 0.4357990241681017,
+        "top": 0.7851426810902248,
+        "right": 0.6410583573665248,
+        "bottom": 0.7956333163419111
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.993,
+      "position": {
+        "row": 24,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "0-1v": {
+      "box": {
+        "left": 0.641044158292931,
+        "top": 0.7853428893485029,
+        "right": 0.9464052526575577,
+        "bottom": 0.7957388207290048
+      },
+      "page": 0,
+      "type": "tableCell",
+      "confidence": 0.979,
+      "position": {
+        "row": 24,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "7162d4ac-c61c-4fe0-b5ef-9041bc1774d6"
+      }
+    },
+    "bc38fa09-8c4b-4a79-b72e-c51d00fa461a": {
+      "box": {
+        "left": 0.03971094638109207,
+        "top": 0.8410579562187195,
+        "right": 0.22760146856307983,
+        "bottom": 0.9105255007743835
+      },
+      "page": 0,
+      "type": "chunkAttestation",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "5456dd36-eda9-455b-9930-f580a0dca49d": {
+      "box": {
+        "left": 0.8929030895233154,
+        "top": 0.7991963028907776,
+        "right": 0.9858548641204834,
+        "bottom": 0.862788736820221
+      },
+      "page": 0,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "f1b61596-642f-44e1-8d33-2df2f9695269": {
+      "box": {
+        "left": 0.7829760909080505,
+        "top": 0.8645457029342651,
+        "right": 0.9980388283729553,
+        "bottom": 0.9181206226348877
+      },
+      "page": 0,
+      "type": "chunkScanCode",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "53fc7eb5-4e61-474e-904d-1dcf1bce21f8": {
+      "box": {
+        "left": 0.45498815178871155,
+        "top": 0.9264072775840759,
+        "right": 0.5563117265701294,
+        "bottom": 0.9461217522621155
+      },
+      "page": 0,
+      "type": "chunkMarginalia",
+      "confidence": 0.999,
+      "low_confidence_spans": []
+    },
+    "37070f47-0f36-4e7f-b594-f5b7ee654775": {
+      "box": {
+        "left": 0.022619009017944336,
+        "top": 0.9577009081840515,
+        "right": 0.6224167346954346,
+        "bottom": 0.9844508767127991
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.996,
+      "low_confidence_spans": []
+    },
+    "3a43c716-433d-4196-97c4-36729896e1b5": {
+      "box": {
+        "left": 0.7103896141052246,
+        "top": 0.9616373181343079,
+        "right": 0.9681165218353271,
+        "bottom": 0.9855939745903015
+      },
+      "page": 0,
+      "type": "chunkText",
+      "confidence": 0.999,
+      "low_confidence_spans": []
+    },
+    "5d11a0c1-98d7-4900-af02-afb35208758e": {
+      "box": {
+        "left": 0.051558464765548706,
+        "top": 0.015261504799127579,
+        "right": 0.33903196454048157,
+        "bottom": 0.09028984606266022
+      },
+      "page": 1,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "51bdcbb4-2990-41bf-8db9-34ff9d352284": {
+      "box": {
+        "left": 0.5407529473304749,
+        "top": 0.0014810189604759216,
+        "right": 0.8096476197242737,
+        "bottom": 0.1069229394197464
+      },
+      "page": 1,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "6910ffed-28f9-493c-9d19-3454c29075d6": {
+      "box": {
+        "left": 0.8167884349822998,
+        "top": 0.017115719616413116,
+        "right": 0.9338504076004028,
+        "bottom": 0.10678760707378387
+      },
+      "page": 1,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "bd274cd4-5856-445d-b9fe-401dd0dfdfab": {
+      "box": {
+        "left": 0.05266484618186951,
+        "top": 0.12785309553146362,
+        "right": 0.46179482340812683,
+        "bottom": 0.2299511432647705
+      },
+      "page": 1,
+      "type": "chunkText",
+      "confidence": 0.982,
+      "low_confidence_spans": []
+    },
+    "298a5bab-d0f1-4769-b624-7e383d7d49e4": {
+      "box": {
+        "left": 0.5062057375907898,
+        "top": 0.1274382770061493,
+        "right": 0.7973158955574036,
+        "bottom": 0.2300473153591156
+      },
+      "page": 1,
+      "type": "chunkText",
+      "confidence": 0.974,
+      "low_confidence_spans": []
+    },
+    "668474ab-d804-447f-94d2-659388536c2c": {
+      "box": {
+        "left": 0.052685827016830444,
+        "top": 0.23501178622245789,
+        "right": 0.9511847496032715,
+        "bottom": 0.47836270928382874
+      },
+      "page": 1,
+      "type": "chunkTable",
+      "confidence": 0.139,
+      "low_confidence_spans": []
+    },
+    "1-1": {
+      "box": {
+        "left": 0.05937412694396142,
+        "top": 0.23643319171300015,
+        "right": 0.9467296940163852,
+        "bottom": 0.4748119811676901
+      },
+      "page": 1,
+      "type": "table",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "1-2": {
+      "box": {
+        "left": 0.05965060976775126,
+        "top": 0.23643319171300015,
+        "right": 0.9467296940163852,
+        "bottom": 0.262334478144888
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.962,
+      "position": {
+        "row": 0,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 5,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-3": {
+      "box": {
+        "left": 0.05959661660294034,
+        "top": 0.26232102391349177,
+        "right": 0.43733602933992605,
+        "bottom": 0.3038088807493862
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.963,
+      "position": {
+        "row": 1,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 3,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-4": {
+      "box": {
+        "left": 0.43725588870667864,
+        "top": 0.2623028793408927,
+        "right": 0.9466880921386306,
+        "bottom": 0.30381611471844067
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": null,
+      "position": {
+        "row": 1,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 2,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-5": {
+      "box": {
+        "left": 0.05957056932136553,
+        "top": 0.3038035172613127,
+        "right": 0.2820991746440592,
+        "bottom": 0.3238089335447472
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 2,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-6": {
+      "box": {
+        "left": 0.2815580803364119,
+        "top": 0.30380667722560994,
+        "right": 0.35291560841874775,
+        "bottom": 0.32379475287829196
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.976,
+      "position": {
+        "row": 2,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-7": {
+      "box": {
+        "left": 0.3527128214856315,
+        "top": 0.30380768295518157,
+        "right": 0.4372558887066787,
+        "bottom": 0.3237902074800111
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 2,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-8": {
+      "box": {
+        "left": 0.4372173019083871,
+        "top": 0.3038088807493862,
+        "right": 0.6304886671346245,
+        "bottom": 0.32378480929411596
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 2,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-9": {
+      "box": {
+        "left": 0.6304673021935129,
+        "top": 0.3038116247230907,
+        "right": 0.9466213333679712,
+        "bottom": 0.3237724630285396
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.992,
+      "position": {
+        "row": 2,
+        "col": 4,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-a": {
+      "box": {
+        "left": 0.05954863740199018,
+        "top": 0.32375227037336196,
+        "right": 0.9465892733940595,
+        "bottom": 0.3406535772262186
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.991,
+      "position": {
+        "row": 3,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 5,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-b": {
+      "box": {
+        "left": 0.05950867311167272,
+        "top": 0.34065023506682035,
+        "right": 0.281101788013762,
+        "bottom": 0.3713478461070777
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.33,
+      "position": {
+        "row": 4,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-c": {
+      "box": {
+        "left": 0.2802710984544027,
+        "top": 0.3406491573855337,
+        "right": 0.35254173325588095,
+        "bottom": 0.37133598710986093
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.979,
+      "position": {
+        "row": 4,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-d": {
+      "box": {
+        "left": 0.35223035597222674,
+        "top": 0.3406478805344487,
+        "right": 0.4371847281070205,
+        "bottom": 0.37133212157598083
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.986,
+      "position": {
+        "row": 4,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-e": {
+      "box": {
+        "left": 0.4371254652474802,
+        "top": 0.3406449642458199,
+        "right": 0.6305395562744481,
+        "bottom": 0.3713275611492549
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.997,
+      "position": {
+        "row": 4,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-f": {
+      "box": {
+        "left": 0.6305067264961298,
+        "top": 0.34064019650730937,
+        "right": 0.9465621153762026,
+        "bottom": 0.3713171712599265
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.982,
+      "position": {
+        "row": 4,
+        "col": 4,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-g": {
+      "box": {
+        "left": 0.05947538022873461,
+        "top": 0.37133598710986093,
+        "right": 0.2802710984544027,
+        "bottom": 0.39695087643627835
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.139,
+      "position": {
+        "row": 5,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-h": {
+      "box": {
+        "left": 0.2795776814868878,
+        "top": 0.37133212157598083,
+        "right": 0.35223035597222674,
+        "bottom": 0.3969616267005349
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.99,
+      "position": {
+        "row": 5,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-i": {
+      "box": {
+        "left": 0.351970262272102,
+        "top": 0.3713275611492549,
+        "right": 0.4371254652474802,
+        "bottom": 0.3969742648514035
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.988,
+      "position": {
+        "row": 5,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-j": {
+      "box": {
+        "left": 0.4370759244123504,
+        "top": 0.3713171712599265,
+        "right": 0.6305670489163611,
+        "bottom": 0.3970029981925436
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.961,
+      "position": {
+        "row": 5,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-k": {
+      "box": {
+        "left": 0.6305395562744481,
+        "top": 0.3713001976923859,
+        "right": 0.9465128100409541,
+        "bottom": 0.3970499098405181
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.961,
+      "position": {
+        "row": 5,
+        "col": 4,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-l": {
+      "box": {
+        "left": 0.05944193072855185,
+        "top": 0.39691819134788486,
+        "right": 0.2795776814868878,
+        "bottom": 0.4226196015307294
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.999,
+      "position": {
+        "row": 6,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-m": {
+      "box": {
+        "left": 0.2788828071390759,
+        "top": 0.39695087643627835,
+        "right": 0.351970262272102,
+        "bottom": 0.4226231779066326
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.99,
+      "position": {
+        "row": 6,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-n": {
+      "box": {
+        "left": 0.3517098433614872,
+        "top": 0.3969616267005349,
+        "right": 0.4370759244123504,
+        "bottom": 0.42262736761405706
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 6,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-o": {
+      "box": {
+        "left": 0.4370263712163806,
+        "top": 0.3969742648514035,
+        "right": 0.6305944859520288,
+        "bottom": 0.4226368733193153
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.997,
+      "position": {
+        "row": 6,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-p": {
+      "box": {
+        "left": 0.6305670489163611,
+        "top": 0.3970029981925436,
+        "right": 0.946471401099632,
+        "bottom": 0.4226523833194358
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.981,
+      "position": {
+        "row": 6,
+        "col": 4,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-q": {
+      "box": {
+        "left": 0.05940901389319325,
+        "top": 0.4226088252709326,
+        "right": 0.2788828071390759,
+        "bottom": 0.44789702992863223
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 7,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-r": {
+      "box": {
+        "left": 0.27819852552759244,
+        "top": 0.4226196015307294,
+        "right": 0.3517098433614872,
+        "bottom": 0.44789926648279027
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.99,
+      "position": {
+        "row": 7,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-s": {
+      "box": {
+        "left": 0.35145333620809105,
+        "top": 0.4226231779066326,
+        "right": 0.4370263712163806,
+        "bottom": 0.44790187763600603
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 7,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-t": {
+      "box": {
+        "left": 0.43697754933468674,
+        "top": 0.42262736761405706,
+        "right": 0.6306215344975065,
+        "bottom": 0.44790778981100404
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.991,
+      "position": {
+        "row": 7,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-u": {
+      "box": {
+        "left": 0.6305944859520288,
+        "top": 0.4226368733193153,
+        "right": 0.9464302289375555,
+        "bottom": 0.4479174305755076
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.977,
+      "position": {
+        "row": 7,
+        "col": 4,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-v": {
+      "box": {
+        "left": 0.05937412694396142,
+        "top": 0.4478903500316067,
+        "right": 0.27819852552759244,
+        "bottom": 0.47471622784843626
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 8,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-w": {
+      "box": {
+        "left": 0.27747250689617275,
+        "top": 0.44789702992863223,
+        "right": 0.35145333620809105,
+        "bottom": 0.4747267796753273
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.99,
+      "position": {
+        "row": 8,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-x": {
+      "box": {
+        "left": 0.35118108486584,
+        "top": 0.44789926648279027,
+        "right": 0.43697754933468674,
+        "bottom": 0.4747390545347073
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 8,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-y": {
+      "box": {
+        "left": 0.4369257089043715,
+        "top": 0.44790187763600603,
+        "right": 0.6306502828342481,
+        "bottom": 0.474766787374289
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.98,
+      "position": {
+        "row": 8,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "1-z": {
+      "box": {
+        "left": 0.6306215344975065,
+        "top": 0.44790778981100404,
+        "right": 0.9463895994014538,
+        "bottom": 0.47481198116769
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 8,
+        "col": 4,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "668474ab-d804-447f-94d2-659388536c2c"
+      }
+    },
+    "a865b729-6e69-4279-a91f-84572b5e8fa1": {
+      "box": {
+        "left": 0.0511496365070343,
+        "top": 0.5011084079742432,
+        "right": 0.8909903764724731,
+        "bottom": 0.597022533416748
+      },
+      "page": 1,
+      "type": "chunkTable",
+      "confidence": 0.975,
+      "low_confidence_spans": []
+    },
+    "1-A": {
+      "box": {
+        "left": 0.05682521237777731,
+        "top": 0.5247359943140424,
+        "right": 0.8846031237210852,
+        "bottom": 0.5938868559203172
+      },
+      "page": 1,
+      "type": "table",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "1-B": {
+      "box": {
+        "left": 0.05682521237777731,
+        "top": 0.5247755781474763,
+        "right": 0.31642071970894253,
+        "bottom": 0.5455476238173358
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 0,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-C": {
+      "box": {
+        "left": 0.3163110812337436,
+        "top": 0.5247679995915656,
+        "right": 0.4251421532036306,
+        "bottom": 0.5455479309279753
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 0,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-D": {
+      "box": {
+        "left": 0.42511390915563524,
+        "top": 0.5247532289167323,
+        "right": 0.637171616602779,
+        "bottom": 0.5455485293858117
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 0,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-E": {
+      "box": {
+        "left": 0.637004542485699,
+        "top": 0.5247359943140424,
+        "right": 0.884603123721085,
+        "bottom": 0.5455492287774215
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.997,
+      "position": {
+        "row": 0,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-F": {
+      "box": {
+        "left": 0.05683538380474312,
+        "top": 0.5455468905542068,
+        "right": 0.8845988899697854,
+        "bottom": 0.5648439386959353
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.962,
+      "position": {
+        "row": 1,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 4,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-G": {
+      "box": {
+        "left": 0.05684479099861915,
+        "top": 0.5647408282060815,
+        "right": 0.3166132484144929,
+        "bottom": 0.582029348265244
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.977,
+      "position": {
+        "row": 2,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-H": {
+      "box": {
+        "left": 0.3165221955194151,
+        "top": 0.5647731754833416,
+        "right": 0.42519172839133207,
+        "bottom": 0.5820240072875644
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.984,
+      "position": {
+        "row": 2,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-I": {
+      "box": {
+        "left": 0.42516830251898047,
+        "top": 0.5647867092205292,
+        "right": 0.6368497667747808,
+        "bottom": 0.5820217747834315
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.971,
+      "position": {
+        "row": 2,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-J": {
+      "box": {
+        "left": 0.6367115431775828,
+        "top": 0.5648130777797333,
+        "right": 0.8845949651111414,
+        "bottom": 0.5820174256816502
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.995,
+      "position": {
+        "row": 2,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-K": {
+      "box": {
+        "left": 0.05685326432300814,
+        "top": 0.5820240072875644,
+        "right": 0.31667580680048224,
+        "bottom": 0.5938762849523611
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.961,
+      "position": {
+        "row": 3,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-L": {
+      "box": {
+        "left": 0.3166132484144929,
+        "top": 0.5820217747834315,
+        "right": 0.42520784376760035,
+        "bottom": 0.593878305135345
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.973,
+      "position": {
+        "row": 3,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-M": {
+      "box": {
+        "left": 0.42519172839133207,
+        "top": 0.5820174256816502,
+        "right": 0.6367115431775828,
+        "bottom": 0.5938822402278154
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.974,
+      "position": {
+        "row": 3,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "1-N": {
+      "box": {
+        "left": 0.6366162185912628,
+        "top": 0.5820123289721788,
+        "right": 0.8845914727805874,
+        "bottom": 0.5938868559203172
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.994,
+      "position": {
+        "row": 3,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a865b729-6e69-4279-a91f-84572b5e8fa1"
+      }
+    },
+    "e328a581-9b1a-47d3-8c87-996e129b3d5a": {
+      "box": {
+        "left": 0.05075123906135559,
+        "top": 0.6128441691398621,
+        "right": 0.8895062208175659,
+        "bottom": 0.7089387774467468
+      },
+      "page": 1,
+      "type": "chunkTable",
+      "confidence": 0.976,
+      "low_confidence_spans": []
+    },
+    "1-O": {
+      "box": {
+        "left": 0.05602187294055881,
+        "top": 0.6379827838326833,
+        "right": 0.8853001014661732,
+        "bottom": 0.707969355306318
+      },
+      "page": 1,
+      "type": "table",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "1-P": {
+      "box": {
+        "left": 0.05602187294055881,
+        "top": 0.638013788715615,
+        "right": 0.20207878490783351,
+        "bottom": 0.6588661925181964
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 0,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "e328a581-9b1a-47d3-8c87-996e129b3d5a"
+      }
+    },
+    "1-Q": {
+      "box": {
+        "left": 0.20196144998628524,
+        "top": 0.6380036597340619,
+        "right": 0.4251588283646066,
+        "bottom": 0.6588598740320136
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 0,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "e328a581-9b1a-47d3-8c87-996e129b3d5a"
+      }
+    },
+    "1-R": {
+      "box": {
+        "left": 0.42474746613508657,
+        "top": 0.6379964920344429,
+        "right": 0.5830197874492331,
+        "bottom": 0.6588502247082076
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 0,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "e328a581-9b1a-47d3-8c87-996e129b3d5a"
+      }
+    },
+    "1-S": {
+      "box": {
+        "left": 0.582668326034017,
+        "top": 0.6379827838326833,
+        "right": 0.8850390856743673,
+        "bottom": 0.6588433848286711
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.969,
+      "position": {
+        "row": 0,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "e328a581-9b1a-47d3-8c87-996e129b3d5a"
+      }
+    },
+    "1-T": {
+      "box": {
+        "left": 0.05607865103966533,
+        "top": 0.6588598740320136,
+        "right": 0.20196144998628524,
+        "bottom": 0.6742915282717405
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 1,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "e328a581-9b1a-47d3-8c87-996e129b3d5a"
+      }
+    },
+    "1-U": {
+      "box": {
+        "left": 0.2018745908992146,
+        "top": 0.6588502247082076,
+        "right": 0.42474746613508657,
+        "bottom": 0.6743018727438265
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.995,
+      "position": {
+        "row": 1,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "e328a581-9b1a-47d3-8c87-996e129b3d5a"
+      }
+    },
+    "1-V": {
+      "box": {
+        "left": 0.4244425610155344,
+        "top": 0.6588433848286711,
+        "right": 0.582668326034017,
+        "bottom": 0.674309214612377
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.972,
+      "position": {
+        "row": 1,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "e328a581-9b1a-47d3-8c87-996e129b3d5a"
+      }
+    },
+    "1-W": {
+      "box": {
+        "left": 0.5824075849021406,
+        "top": 0.6588302885247843,
+        "right": 0.8851213810203921,
+        "bottom": 0.6743232840870295
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.97,
+      "position": {
+        "row": 1,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "e328a581-9b1a-47d3-8c87-996e129b3d5a"
+      }
+    },
+    "1-X": {
+      "box": {
+        "left": 0.056120646922863074,
+        "top": 0.6742847539474561,
+        "right": 0.2018745908992146,
+        "bottom": 0.7077444043202953
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.989,
+      "position": {
+        "row": 2,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "e328a581-9b1a-47d3-8c87-996e129b3d5a"
+      }
+    },
+    "1-Y": {
+      "box": {
+        "left": 0.2016862970048385,
+        "top": 0.6742915282717405,
+        "right": 0.5824075849021406,
+        "bottom": 0.7078694988569725
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": 0.986,
+      "position": {
+        "row": 2,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 2,
+        "chunk_id": "e328a581-9b1a-47d3-8c87-996e129b3d5a"
+      }
+    },
+    "1-Z": {
+      "box": {
+        "left": 0.5818417861947704,
+        "top": 0.674309214612377,
+        "right": 0.885300101466173,
+        "bottom": 0.707969355306318
+      },
+      "page": 1,
+      "type": "tableCell",
+      "confidence": null,
+      "position": {
+        "row": 2,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "e328a581-9b1a-47d3-8c87-996e129b3d5a"
+      }
+    },
+    "d869a508-b216-4ef4-b6e0-10510e83034f": {
+      "box": {
+        "left": 0.8910233974456787,
+        "top": 0.7977825403213501,
+        "right": 0.9876012802124023,
+        "bottom": 0.8625885248184204
+      },
+      "page": 1,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "3289b69e-2d5e-450e-812d-587988705cea": {
+      "box": {
+        "left": 0.7808800339698792,
+        "top": 0.8642890453338623,
+        "right": 0.9984363913536072,
+        "bottom": 0.9188213348388672
+      },
+      "page": 1,
+      "type": "chunkScanCode",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "683e394b-c10b-4099-b3d2-48207ce3c48d": {
+      "box": {
+        "left": 0.03829994797706604,
+        "top": 0.8404306173324585,
+        "right": 0.22829529643058777,
+        "bottom": 0.9112662076950073
+      },
+      "page": 1,
+      "type": "chunkAttestation",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "c9c55f96-3df8-4411-8f14-a3e02ecf2d40": {
+      "box": {
+        "left": 0.45511943101882935,
+        "top": 0.9261603951454163,
+        "right": 0.5558217167854309,
+        "bottom": 0.9464522004127502
+      },
+      "page": 1,
+      "type": "chunkMarginalia",
+      "confidence": 0.999,
+      "low_confidence_spans": []
+    },
+    "d3978f88-bd51-4c66-94da-72825b6c8d25": {
+      "box": {
+        "left": 0.021815955638885498,
+        "top": 0.9570788741111755,
+        "right": 0.6237966418266296,
+        "bottom": 0.9850538372993469
+      },
+      "page": 1,
+      "type": "chunkText",
+      "confidence": 0.999,
+      "low_confidence_spans": []
+    },
+    "615b662c-c539-40fc-ab2d-0b279951735a": {
+      "box": {
+        "left": 0.7096282243728638,
+        "top": 0.960784912109375,
+        "right": 0.9690061807632446,
+        "bottom": 0.98624587059021
+      },
+      "page": 1,
+      "type": "chunkText",
+      "confidence": 1.0,
+      "low_confidence_spans": []
+    },
+    "0b20c636-d873-4101-88b4-776dd6ccb8c1": {
+      "box": {
+        "left": 0.05142007768154144,
+        "top": 0.015158850699663162,
+        "right": 0.3390975594520569,
+        "bottom": 0.0903342217206955
+      },
+      "page": 2,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "9026f58a-3860-4bc9-940b-defa68d80f1a": {
+      "box": {
+        "left": 0.5405243039131165,
+        "top": 0.0014303699135780334,
+        "right": 0.8102064728736877,
+        "bottom": 0.10685812681913376
+      },
+      "page": 2,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "89e0bfec-e447-48d7-bbbd-e789ee76ea91": {
+      "box": {
+        "left": 0.8168373703956604,
+        "top": 0.01720457151532173,
+        "right": 0.9336747527122498,
+        "bottom": 0.10687319934368134
+      },
+      "page": 2,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "57859478-b7c8-486f-8969-6ed1d1bdc9df": {
+      "box": {
+        "left": 0.051644131541252136,
+        "top": 0.1276124119758606,
+        "right": 0.4633512496948242,
+        "bottom": 0.23033586144447327
+      },
+      "page": 2,
+      "type": "chunkText",
+      "confidence": 0.969,
+      "low_confidence_spans": []
+    },
+    "a1517b58-9d63-4903-97c2-cab8aa7aed8b": {
+      "box": {
+        "left": 0.5055925250053406,
+        "top": 0.12728895246982574,
+        "right": 0.7983031868934631,
+        "bottom": 0.2301429659128189
+      },
+      "page": 2,
+      "type": "chunkText",
+      "confidence": 0.99,
+      "low_confidence_spans": []
+    },
+    "a5f4ddf7-ff22-4ef7-8c35-d340398889db": {
+      "box": {
+        "left": 0.050752192735672,
+        "top": 0.2342672199010849,
+        "right": 0.9525847434997559,
+        "bottom": 0.6836374402046204
+      },
+      "page": 2,
+      "type": "chunkTable",
+      "confidence": 0.467,
+      "low_confidence_spans": []
+    },
+    "2-1": {
+      "box": {
+        "left": 0.058331100860979035,
+        "top": 0.23618177091465553,
+        "right": 0.9465615665329565,
+        "bottom": 0.6750762669512129
+      },
+      "page": 2,
+      "type": "table",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "2-2": {
+      "box": {
+        "left": 0.05892459882816102,
+        "top": 0.23618177091465553,
+        "right": 0.9465615665329564,
+        "bottom": 0.26210518358847507
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.964,
+      "position": {
+        "row": 0,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 4,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-3": {
+      "box": {
+        "left": 0.05887745627924773,
+        "top": 0.26210153586715607,
+        "right": 0.9464635971195938,
+        "bottom": 0.29490817630914495
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.994,
+      "position": {
+        "row": 1,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 4,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-4": {
+      "box": {
+        "left": 0.05884878649781312,
+        "top": 0.29488180999529934,
+        "right": 0.3529957051051485,
+        "bottom": 0.31485734438303487
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 2,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-5": {
+      "box": {
+        "left": 0.3529716726874442,
+        "top": 0.29487074314284667,
+        "right": 0.4764903041605565,
+        "bottom": 0.3148354771112686
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 2,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-6": {
+      "box": {
+        "left": 0.47644729118805196,
+        "top": 0.2948550688792869,
+        "right": 0.6512949007867047,
+        "bottom": 0.31482629382220995
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 2,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-7": {
+      "box": {
+        "left": 0.6511042293525152,
+        "top": 0.29482861948682304,
+        "right": 0.9463398979583875,
+        "bottom": 0.3148133117309289
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.963,
+      "position": {
+        "row": 2,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-8": {
+      "box": {
+        "left": 0.058821822532791904,
+        "top": 0.3148354771112686,
+        "right": 0.3529716726874442,
+        "bottom": 0.3336479379671483
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.961,
+      "position": {
+        "row": 3,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-9": {
+      "box": {
+        "left": 0.3529490147512009,
+        "top": 0.31482629382220995,
+        "right": 0.4765308987653326,
+        "bottom": 0.3336598606684476
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.991,
+      "position": {
+        "row": 3,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-a": {
+      "box": {
+        "left": 0.4764903041605565,
+        "top": 0.3148133117309289,
+        "right": 0.6511042293525152,
+        "bottom": 0.3336766854408092
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.975,
+      "position": {
+        "row": 3,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-b": {
+      "box": {
+        "left": 0.650924017770481,
+        "top": 0.31479136733646,
+        "right": 0.9462644443923725,
+        "bottom": 0.3337051718437803
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.979,
+      "position": {
+        "row": 3,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-c": {
+      "box": {
+        "left": 0.05876066205817654,
+        "top": 0.3336195617153635,
+        "right": 0.9461929555368433,
+        "bottom": 0.37617658609880666
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.969,
+      "position": {
+        "row": 4,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 4,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-d": {
+      "box": {
+        "left": 0.058732011359744714,
+        "top": 0.37607583747911977,
+        "right": 0.3528979141190485,
+        "bottom": 0.39611247573069447
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 5,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-e": {
+      "box": {
+        "left": 0.3528738412289896,
+        "top": 0.3760334591193286,
+        "right": 0.4766653603764317,
+        "bottom": 0.39606310803448375
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 5,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-f": {
+      "box": {
+        "left": 0.4766222324726491,
+        "top": 0.3759738952492937,
+        "right": 0.6505199306112882,
+        "bottom": 0.3960423313156014
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 5,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-g": {
+      "box": {
+        "left": 0.6503284849005053,
+        "top": 0.37587267518455747,
+        "right": 0.9460335742472047,
+        "bottom": 0.39601318432763877
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.97,
+      "position": {
+        "row": 5,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-h": {
+      "box": {
+        "left": 0.058691720587913616,
+        "top": 0.39606310803448375,
+        "right": 0.3528738412289896,
+        "bottom": 0.4242601368724003
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.467,
+      "position": {
+        "row": 6,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-i": {
+      "box": {
+        "left": 0.3528398804151145,
+        "top": 0.3960423313156014,
+        "right": 0.4767262840915271,
+        "bottom": 0.4243074386395306
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.998,
+      "position": {
+        "row": 6,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-j": {
+      "box": {
+        "left": 0.4766653603764317,
+        "top": 0.39601318432763877,
+        "right": 0.6503284849005053,
+        "bottom": 0.4243736192259444
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.968,
+      "position": {
+        "row": 6,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-k": {
+      "box": {
+        "left": 0.6500575429725763,
+        "top": 0.3959635670047798,
+        "right": 0.945957636333062,
+        "bottom": 0.4244865573478416
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.974,
+      "position": {
+        "row": 6,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-l": {
+      "box": {
+        "left": 0.05862990726867319,
+        "top": 0.42414782650302096,
+        "right": 0.9458498274607062,
+        "bottom": 0.4671676879513501
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.968,
+      "position": {
+        "row": 7,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 4,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-m": {
+      "box": {
+        "left": 0.058600766186154646,
+        "top": 0.46715911689407086,
+        "right": 0.3527882089851332,
+        "bottom": 0.4874867618488704
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.984,
+      "position": {
+        "row": 8,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-n": {
+      "box": {
+        "left": 0.352763729567622,
+        "top": 0.4671619591501069,
+        "right": 0.47686250922070955,
+        "bottom": 0.4875080804671159
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.967,
+      "position": {
+        "row": 8,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-o": {
+      "box": {
+        "left": 0.4768186569801436,
+        "top": 0.467163157573838,
+        "right": 0.6496487363899521,
+        "bottom": 0.4875377295444167
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.998,
+      "position": {
+        "row": 8,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-p": {
+      "box": {
+        "left": 0.6494541035018142,
+        "top": 0.4671648275159527,
+        "right": 0.9456885048046348,
+        "bottom": 0.4875886056500954
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.968,
+      "position": {
+        "row": 8,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-q": {
+      "box": {
+        "left": 0.0585600704851353,
+        "top": 0.4874362283308468,
+        "right": 0.352763729567622,
+        "bottom": 0.5160415127782803
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.978,
+      "position": {
+        "row": 9,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-r": {
+      "box": {
+        "left": 0.3527293379092974,
+        "top": 0.4874867618488704,
+        "right": 0.4769242735324708,
+        "bottom": 0.5161631764011911
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.966,
+      "position": {
+        "row": 9,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-s": {
+      "box": {
+        "left": 0.47686250922070955,
+        "top": 0.4875080804671159,
+        "right": 0.6494541035018142,
+        "bottom": 0.5163319202886243
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.963,
+      "position": {
+        "row": 9,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-t": {
+      "box": {
+        "left": 0.6491790176795633,
+        "top": 0.4875377295444167,
+        "right": 0.9456113194855958,
+        "bottom": 0.5166222032730454
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.986,
+      "position": {
+        "row": 9,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-u": {
+      "box": {
+        "left": 0.05849705111628466,
+        "top": 0.5157533392014402,
+        "right": 0.3527293379092974,
+        "bottom": 0.5596766324493349
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.973,
+      "position": {
+        "row": 10,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-v": {
+      "box": {
+        "left": 0.3526767832878127,
+        "top": 0.5160415127782801,
+        "right": 0.6491790176795634,
+        "bottom": 0.5597499072172452
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.994,
+      "position": {
+        "row": 10,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 2,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-w": {
+      "box": {
+        "left": 0.6487642231558749,
+        "top": 0.5163319202886243,
+        "right": 0.9455015806614924,
+        "bottom": 0.5598233024146966
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": null,
+      "position": {
+        "row": 10,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-x": {
+      "box": {
+        "left": 0.058469803398660015,
+        "top": 0.5596038297947932,
+        "right": 0.3526767832878127,
+        "bottom": 0.5785995199497445
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 11,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-y": {
+      "box": {
+        "left": 0.3526539923524956,
+        "top": 0.5596766324493349,
+        "right": 0.4770588841049076,
+        "bottom": 0.5786147565600244
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 11,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-z": {
+      "box": {
+        "left": 0.4770181304596249,
+        "top": 0.559707404046265,
+        "right": 0.6487642231558749,
+        "bottom": 0.5786357642407587
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 11,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-A": {
+      "box": {
+        "left": 0.6485837967790972,
+        "top": 0.5597499072172452,
+        "right": 0.9453382926707531,
+        "bottom": 0.5786721008110891
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.993,
+      "position": {
+        "row": 11,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-B": {
+      "box": {
+        "left": 0.05844350565464999,
+        "top": 0.5785634894546852,
+        "right": 0.3526539923524956,
+        "bottom": 0.5969082604170568
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.983,
+      "position": {
+        "row": 12,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-C": {
+      "box": {
+        "left": 0.35263194110266805,
+        "top": 0.5785995199497445,
+        "right": 0.47709835670176687,
+        "bottom": 0.5969277761261158
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 12,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-D": {
+      "box": {
+        "left": 0.4770588841049076,
+        "top": 0.5786147565600244,
+        "right": 0.6485837967790972,
+        "bottom": 0.5969546367415062
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.965,
+      "position": {
+        "row": 12,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-E": {
+      "box": {
+        "left": 0.648408787099216,
+        "top": 0.5786357642407587,
+        "right": 0.9452670495200196,
+        "bottom": 0.5970011717640648
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 12,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-F": {
+      "box": {
+        "left": 0.058423534344596295,
+        "top": 0.5968621331474065,
+        "right": 0.35263194110266805,
+        "bottom": 0.610789118116364
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.989,
+      "position": {
+        "row": 13,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-G": {
+      "box": {
+        "left": 0.3526152228438947,
+        "top": 0.5969082604170568,
+        "right": 0.4771282617447628,
+        "bottom": 0.6108019997922256
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.979,
+      "position": {
+        "row": 13,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-H": {
+      "box": {
+        "left": 0.47709835670176687,
+        "top": 0.5969277761261158,
+        "right": 0.648408787099216,
+        "bottom": 0.6108197061619298
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.996,
+      "position": {
+        "row": 13,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-I": {
+      "box": {
+        "left": 0.648276326907646,
+        "top": 0.5969546367415062,
+        "right": 0.9451977707926841,
+        "bottom": 0.6108504191822107
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.98,
+      "position": {
+        "row": 13,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-J": {
+      "box": {
+        "left": 0.05839760186253529,
+        "top": 0.6107586820913028,
+        "right": 0.3526152228438947,
+        "bottom": 0.6288346626280691
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 14,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-K": {
+      "box": {
+        "left": 0.3525934885901915,
+        "top": 0.610789118116364,
+        "right": 0.4771671587955201,
+        "bottom": 0.6288479989981887
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 14,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-L": {
+      "box": {
+        "left": 0.4771282617447628,
+        "top": 0.6108019997922256,
+        "right": 0.648276326907646,
+        "bottom": 0.628866298819412
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.966,
+      "position": {
+        "row": 14,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-M": {
+      "box": {
+        "left": 0.648103918458174,
+        "top": 0.6108197061619298,
+        "right": 0.9451454245369384,
+        "bottom": 0.6288980916189443
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 1.0,
+      "position": {
+        "row": 14,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-N": {
+      "box": {
+        "left": 0.05837604621097475,
+        "top": 0.6288031671665757,
+        "right": 0.3525934885901915,
+        "bottom": 0.6438889984865555
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.997,
+      "position": {
+        "row": 15,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-O": {
+      "box": {
+        "left": 0.35257535698132453,
+        "top": 0.6288346626280691,
+        "right": 0.4771996580578288,
+        "bottom": 0.6439257915403471
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.995,
+      "position": {
+        "row": 15,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-P": {
+      "box": {
+        "left": 0.4771671587955201,
+        "top": 0.6288479989981887,
+        "right": 0.648103918458174,
+        "bottom": 0.6439762052912194
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.993,
+      "position": {
+        "row": 15,
+        "col": 2,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-Q": {
+      "box": {
+        "left": 0.6479595656933106,
+        "top": 0.628866298819412,
+        "right": 0.9450772094167618,
+        "bottom": 0.644063906937554
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.974,
+      "position": {
+        "row": 15,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-R": {
+      "box": {
+        "left": 0.058331100860979035,
+        "top": 0.6438021415014157,
+        "right": 0.35257535698132453,
+        "bottom": 0.6750762669512129
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.963,
+      "position": {
+        "row": 16,
+        "col": 0,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-S": {
+      "box": {
+        "left": 0.35253837022438045,
+        "top": 0.6438889984865555,
+        "right": 0.6479595656933106,
+        "bottom": 0.6745984112823394
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": 0.972,
+      "position": {
+        "row": 16,
+        "col": 1,
+        "rowspan": 1,
+        "colspan": 2,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "2-T": {
+      "box": {
+        "left": 0.6476715954651238,
+        "top": 0.6439762052912194,
+        "right": 0.9450198869050548,
+        "bottom": 0.6741190516626421
+      },
+      "page": 2,
+      "type": "tableCell",
+      "confidence": null,
+      "position": {
+        "row": 16,
+        "col": 3,
+        "rowspan": 1,
+        "colspan": 1,
+        "chunk_id": "a5f4ddf7-ff22-4ef7-8c35-d340398889db"
+      }
+    },
+    "72139f8d-9536-4a9a-b13f-92424c2e38a2": {
+      "box": {
+        "left": 0.038659945130348206,
+        "top": 0.840324342250824,
+        "right": 0.22859640419483185,
+        "bottom": 0.9110738635063171
+      },
+      "page": 2,
+      "type": "chunkAttestation",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "68d2b0c4-cf7d-4aba-bbca-6ddbadca607d": {
+      "box": {
+        "left": 0.8917310833930969,
+        "top": 0.7982231974601746,
+        "right": 0.9867996573448181,
+        "bottom": 0.8628714680671692
+      },
+      "page": 2,
+      "type": "chunkLogo",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "ebf47d6f-d328-47e2-858d-bed4eb3f1ade": {
+      "box": {
+        "left": 0.7822906970977783,
+        "top": 0.8644378185272217,
+        "right": 0.9985066652297974,
+        "bottom": 0.9184654951095581
+      },
+      "page": 2,
+      "type": "chunkScanCode",
+      "confidence": null,
+      "low_confidence_spans": []
+    },
+    "7de4b87d-c470-4f3d-9fae-6e883f6b2886": {
+      "box": {
+        "left": 0.4549126625061035,
+        "top": 0.9263660311698914,
+        "right": 0.5559799671173096,
+        "bottom": 0.9460154175758362
+      },
+      "page": 2,
+      "type": "chunkMarginalia",
+      "confidence": 0.999,
+      "low_confidence_spans": []
+    },
+    "286765ca-ea42-4cf8-9192-a9672807a840": {
+      "box": {
+        "left": 0.02196645736694336,
+        "top": 0.9574502110481262,
+        "right": 0.6228215098381042,
+        "bottom": 0.9846944212913513
+      },
+      "page": 2,
+      "type": "chunkText",
+      "confidence": 0.999,
+      "low_confidence_spans": []
+    },
+    "c040db4c-44d4-4a61-b4d7-84e4b5014020": {
+      "box": {
+        "left": 0.7097829580307007,
+        "top": 0.9612877368927002,
+        "right": 0.968783974647522,
+        "bottom": 0.9859226942062378
+      },
+      "page": 2,
+      "type": "chunkText",
+      "confidence": 1.0,
+      "low_confidence_spans": []
+    }
+  },
+  "metadata": {
+    "filename": "demo_labs_cbc_1.pdf",
+    "org_id": null,
+    "page_count": 3,
+    "duration_ms": 12026,
+    "credit_usage": 9.0,
+    "job_id": "08b4b32975af4227b9cc59a1306cb343",
+    "version": "dpt-2-20260410",
+    "failed_pages": []
+  }
+}
